@@ -1,6 +1,6 @@
 # DSH 升级预告：dsh-v0.2.1-rc.4 → dsh-v0.2.3-alpha.4
 
-生成时间：2026-12-10T13:59:38.091Z
+生成时间：2026-12-10T18:13:42.461Z
 
 - 报告：`archive/0.2.1-rc.4_to_0.2.3-alpha.4/report.json`
 - registry: 2 个插件
