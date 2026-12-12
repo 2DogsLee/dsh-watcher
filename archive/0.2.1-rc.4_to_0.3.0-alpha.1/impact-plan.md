@@ -1,6 +1,6 @@
 # DSH 升级预告：dsh-v0.2.1-rc.4 → dsh-v0.3.0-alpha.1
 
-生成时间：2026-12-11T19:29:23.765Z
+生成时间：2026-12-12T05:44:21.025Z
 
 - 报告：`archive/0.2.1-rc.4_to_0.3.0-alpha.1/report.json`
 - registry: 2 个插件
@@ -9,7 +9,7 @@
 
 **有 8 处必须处理**（相关命中 1604 条；另有 1596 条低优先/待复核）。
 
-报告总计数：warning=1177，breaking=1999，relevant=1035，info=4148
+报告总计数：breaking=1999，relevant=1035，warning=1177，info=4148
 
 ## 必须处理（相关 breaking 与应对）
 
