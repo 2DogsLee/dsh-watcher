@@ -3,12 +3,12 @@
   "repo": "_dsh",
   "from": "dsh-v0.2.1-rc.4",
   "to": "dsh-v0.3.0-rc.3",
-  "generated": "2026-12-16T14:29:22.8969940Z",
+  "generated": "2026-12-16T17:19:15.1985544Z",
   "counts": {
-    "relevant": 1035,
-    "info": 4174,
     "warning": 1194,
-    "breaking": 2008
+    "breaking": 2008,
+    "info": 4174,
+    "relevant": 1035
   },
   "findings": [
     {
