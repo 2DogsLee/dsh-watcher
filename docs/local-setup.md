@@ -78,6 +78,11 @@ node $TOOL/scripts/audit-local.mjs --dsh-home <你的 DSH_HOME> --runtime <DSH �
 # 或 $env:DSH_HOME / $env:DSH_RUNTIME（runtime 不做默认猜测，必须显式给）
 ```
 
+> Desktop 0.7.x 起内核打包在 `resources\dsh-runtime\app.asar` 里，普通 node 的 fs 读不了。
+> `--runtime` 照旧给 `resources\dsh-runtime` 即可：脚本会自动改读其中的 `app.asar`，
+> 并用环境变量 `DSH_NODE_EXECUTABLE`（桌面版主程序 exe，DSH 的工具子进程自带）以 Electron
+> 运行时重跑自己。在 DSH 会话外手动跑时请先设好该变量。
+
 首次运行会在 `$TOOL/.state/runtime-packages.json` 写包清单快照（C6 的基线）。
 
 ## 4. 建定时任务（三选一）

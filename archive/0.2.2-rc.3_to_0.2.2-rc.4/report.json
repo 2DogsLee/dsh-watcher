@@ -1,0 +1,29 @@
+{
+  "tool": "dsh-api-watch v1",
+  "repo": "deepseek harness",
+  "from": "dsh-v0.2.2-rc.3",
+  "to": "dsh-v0.2.2-rc.4",
+  "generated": "2026-11-18T01:10:01.1604887Z",
+  "counts": {
+    "info": 0,
+    "breaking": 0,
+    "warning": 2,
+    "relevant": 0
+  },
+  "findings": [
+    {
+      "severity": "warning",
+      "kind": "upgrade-guide-added",
+      "path": "docs/upgrade-guide/v0.2.2-rc.3/deepseek-refusal-code/guide.md",
+      "detail": "官方新增升级指南 = 上游承认存在需要迁移的变更，务必人工阅读",
+      "relevant": false
+    },
+    {
+      "severity": "warning",
+      "kind": "upgrade-guide-added",
+      "path": "docs/upgrade-guide/v0.2.2-rc.3/deepseek-refusal-code/guide.zh.md",
+      "detail": "官方新增升级指南 = 上游承认存在需要迁移的变更，务必人工阅读",
+      "relevant": false
+    }
+  ]
+}

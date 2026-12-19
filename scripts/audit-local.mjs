@@ -17,9 +17,12 @@
  *   node scripts/audit-local.mjs --out audit.md        # 同时写 markdown
  *   node scripts/audit-local.mjs --report <report.json> --registry registry.json
  *                                                      # 交叉比对官方删包与注册表依赖
+ *   Desktop 0.7.x+（内核在 app.asar 内）：--runtime 给到 resources\dsh-runtime 即可，脚本会自动
+ *   改读其中的 app.asar，并用 $DSH_NODE_EXECUTABLE 以 Electron 运行时重跑自己（见 app.asar 支持一节）。
  * 退出码: 0 = 通过；1 = 有 error；2 = 仅有 warning
  */
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, existsSync } from 'node:fs'
+import { spawnSync } from 'node:child_process'
 import { join, dirname, resolve } from 'node:path'
 import { homedir } from 'node:os'
 import { fileURLToPath } from 'node:url'
@@ -36,11 +39,20 @@ const opt = (name, dflt) => {
 }
 const flag = (name) => argv.includes('--' + name)
 
+/* ---------------- app.asar 支持（Desktop 0.7.x 起内核打包在 app.asar 内） ----------------
+ * 普通 node 的 fs 读不到 asar；Electron 以 ELECTRON_RUN_AS_NODE=1 运行时自带 asar 支持。
+ *   1) runtime 指向"含 app.asar 的目录"（如 <安装目录>\resources\dsh-runtime）→ 规范化为其中的 app.asar；
+ *   2) 此时若当前进程不是 Electron（没有 process.versions.electron），就用 $DSH_NODE_EXECUTABLE
+ *      原样重跑自身一次并透传退出码（见下方 relaunchForAsar）。
+ *      DSH 的工具子进程默认带该变量（桌面版主程序 exe）。 */
+
+const resolveRuntimeDir = (dir) => (dir && existsSync(join(dir, 'app.asar')) ? join(dir, 'app.asar') : dir)
+
 const cfg = {
   dshHome: opt('dsh-home', process.env.DSH_HOME ?? join(homedir(), '.dsh')),
   // 运行时目录因安装方式而异（Desktop 安装目录、npm 全局、服务器部署…），
   // 不做任何硬编码猜测：用 --runtime 或 DSH_RUNTIME 指定。
-  runtime: opt('runtime', process.env.DSH_RUNTIME ?? ''),
+  runtime: resolveRuntimeDir(opt('runtime', process.env.DSH_RUNTIME ?? '')),
   profiles: (opt('profiles', 'web,desktop,cli') ?? '').split(',').map((s) => s.trim()).filter(Boolean),
   bundleRoots: argv.reduce((acc, cur, i) => {
     if (cur === '--bundle-root' && argv[i + 1]) acc.push(resolve(argv[i + 1]))
@@ -52,6 +64,28 @@ const cfg = {
   json: flag('json'),
   out: opt('out', null),
 }
+
+/** runtime 在 app.asar 里而当前不是 Electron：用 $DSH_NODE_EXECUTABLE 重跑自身（参数原样透传）。 */
+const relaunchForAsar = () => {
+  if (process.versions.electron || !/[\\/]app\.asar([\\/]|$)/.test(cfg.runtime)) return
+  const exe = process.env.DSH_NODE_EXECUTABLE
+  if (!exe || !existsSync(exe)) {
+    console.error(`audit-local：运行时在 app.asar 里，但 DSH_NODE_EXECUTABLE 未设置或不存在（${exe || '空'}）。`)
+    console.error('  请把它指向 DSH 桌面版主程序（如 "D:\\...\\DSH Desktop Pro.exe"），脚本会用它以 ELECTRON_RUN_AS_NODE=1 重跑自己。')
+    process.exit(1)
+  }
+  const child = spawnSync(exe, [fileURLToPath(import.meta.url), ...process.argv.slice(2)], {
+    stdio: 'inherit',
+    env: { ...process.env, ELECTRON_RUN_AS_NODE: '1' },
+  })
+  if (child.error) {
+    console.error(`audit-local：无法用 DSH_NODE_EXECUTABLE 重跑：${child.error.message}`)
+    process.exit(1)
+  }
+  process.exit(child.status ?? 1)
+}
+
+relaunchForAsar()
 
 /* ---------------- 已知废弃清单（内核删包/改名后人工补充修法提示；C6 会先自动发现） ---------------- */
 
@@ -88,7 +122,17 @@ function readPkgManifest(spec) {
     const manifest = join(dir, 'package.json')
     if (existsSync(manifest)) return { dir, pkg: JSON.parse(readFileSync(manifest, 'utf8')), sub }
   }
+  // 官方 Desktop 把 DSH 打包进 app.asar：磁盘上没有明文 node_modules。
+  // 退化为查 probe-asar 生成的包清单快照（仅判断存在性与版本，无子路径 exports）。
+  const snap = asarSnapshot()
+  if (snap && snap.packages?.includes(pkgName)) {
+    return { dir: null, pkg: { version: snap.version, exports: {} }, sub, asar: true }
+  }
   return null
+}
+
+function asarSnapshot() {
+  try { return JSON.parse(readFileSync(join(cfg.stateDir, 'runtime-packages.json'), 'utf8')) } catch { return null }
 }
 
 /* ---------------- 组合文件解析（缩进法：patch 含 !!js 标签，常规 YAML 解析器会失败） ---------------- */
@@ -283,7 +327,13 @@ function checkBundles(bundles) {
 
 function collectRuntimePackages() {
   const scope = join(cfg.runtime, 'node_modules', '@deepseek-ai')
-  if (!existsSync(scope)) return null
+  if (!existsSync(scope)) return asarSnapshot()
+  // asar 打包安装的特征：@deepseek-ai 下只有原生模块，没有 dsh 本体。
+  // 此时改用 scripts/probe-asar.cjs 从 app.asar 维护 .state/runtime-packages.json。
+  if (!existsSync(join(scope, 'dsh', 'package.json'))) {
+    add('warning', 'C6', `运行时缺少 @deepseek-ai/dsh（asar 打包安装）。请用 scripts/probe-asar.cjs 从 app.asar 刷新包清单快照`)
+    return asarSnapshot()
+  }
   const names = readdirSync(scope, { withFileTypes: true })
     .filter((e) => e.isDirectory())
     .map((e) => '@deepseek-ai/' + e.name)

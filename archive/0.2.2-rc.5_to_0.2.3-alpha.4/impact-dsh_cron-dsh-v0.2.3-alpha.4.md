@@ -1,0 +1,1749 @@
+# 插件升级影响分析：dsh_cron × DSH `dsh-v0.2.2-rc.5` → `dsh-v0.2.3-alpha.4`
+
+> 基于 report.json（12/06/2026 01:08:17）扫描 `D:\projects\dsh_cron`（11 个文件）
+> 结论：**改动点 64 处 · 风险点 0 处 · 未命中 breaking 1649 条（其中自动复核通过 1516 条）**
+
+## 一、改动点（breaking 命中，必须处理）
+
+### [package-removed] `packages/client/ui-settings-plugins` — 包被移除或不再是独立包
+
+- `..\dsh_cron\DESIGN.md:312`：`ui-settings-plugins 的 ConfigurablePluginsTab）→ 调整 register 参数`
+
+### [package-removed] `packages/credentials/deepseek-account` — 包被移除或不再是独立包
+
+- `..\dsh_cron\history.json:2920`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:2930`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:2940`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:2950`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:2960`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:2970`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:2980`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:2990`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3000`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3010`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3020`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3030`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3040`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3050`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3060`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3070`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3080`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3560`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3610`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3620`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3630`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3640`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3650`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3660`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3670`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3680`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3690`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:3700`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4180`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4190`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4200`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4210`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4220`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4230`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4370`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4380`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4390`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4400`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4410`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4420`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4430`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4440`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4450`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4460`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4470`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4480`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4490`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4500`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4510`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4520`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4530`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4540`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4550`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4560`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4570`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4580`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4590`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4910`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4920`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4930`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4940`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4950`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4960`：`"provider": "deepseek-account",`
+
+## 二、风险点
+
+warning 级条目在你的代码中零命中。
+
+## 三、未命中 breaking 的自动复核
+
+复核依据：插件 DSH 依赖面（import 模块 + inject 服务名，共 9 个标识）与各 breaking 条目的路径片段求交集。
+
+### ✅ 自动复核通过（依赖面零交集，1516 条）
+
+以下条目涉及的包/文档/配置在你的依赖面中**完全没有出现**，且全文文本扫描零引用，可判定与本插件无关：
+
+- ✅ **[package-removed]** `packages/client/ui-dockkit`
+- ✅ **[package-removed]** `packages/client/ui-primitives`
+- ✅ **[package-removed]** `packages/client/ui-settings-plugin-inventory`
+- ✅ **[package-removed]** `packages/core/tool-executor-native`
+- ✅ **[package-removed]** `packages/core/tool-executor-ptc`
+- ✅ **[package-removed]** `packages/document/tool-office`
+- ✅ **[package-removed]** `packages/experimental/action-cards`
+- ✅ **[package-removed]** `packages/experimental/client-ui-action-cards`
+- ✅ **[package-removed]** `packages/experimental/client-ui-creation-recommendations`
+- ✅ **[package-removed]** `packages/experimental/client-ui-plugin-recommendations`
+- ✅ **[package-removed]** `packages/experimental/creation-recommendations`
+- ✅ **[package-removed]** `packages/experimental/personalized-recommendations`
+- ✅ **[package-removed]** `packages/experimental/plugin-recommendations`
+- ✅ **[package-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[package-removed]** `packages/session/tool-working-directory`
+- ✅ **[config-scope-removed]** `config:@deepseek-ai/dsh-experimental-cua-macos`
+- ✅ **[config-scope-removed]** `config:@deepseek-ai/dsh-experimental-ptc-runtime-python`
+- ✅ **[config-scope-removed]** `config:@deepseek-ai/dsh-tool-executor-ptc`
+- ✅ **[config-scope-removed]** `config:@deepseek-ai/dsh-tool-office`
+- ✅ **[ast-export-removed]** `packages/api/session-controller`
+- ✅ **[ast-export-removed]** `packages/api/session-controller`
+- ✅ **[ast-export-removed]** `packages/api/session-controller`
+- ✅ **[ast-export-removed]** `packages/boot/app-boot`
+- ✅ **[ast-export-removed]** `packages/boot/app-boot`
+- ✅ **[ast-export-removed]** `packages/boot/hmr`
+- ✅ **[ast-export-removed]** `packages/bundle/headless`
+- ✅ **[ast-export-removed]** `packages/bundle/headless`
+- ✅ **[ast-export-removed]** `packages/bundle/web-app`
+- ✅ **[ast-export-removed]** `packages/bundle/web-app`
+- ✅ **[ast-export-removed]** `packages/client/connection`
+- ✅ **[ast-export-removed]** `packages/client/hmr`
+- ✅ **[ast-export-removed]** `packages/client/hmr`
+- ✅ **[ast-export-removed]** `packages/client/hmr`
+- ✅ **[ast-export-removed]** `packages/client/hmr`
+- ✅ **[ast-export-removed]** `packages/client/hmr`
+- ✅ **[ast-export-removed]** `packages/client/modules`
+- ✅ **[ast-export-removed]** `packages/context/time-context`
+- ✅ **[ast-export-removed]** `packages/core/agent-loop`
+- ✅ **[ast-export-removed]** `packages/core/agent-loop`
+- ✅ **[ast-export-removed]** `packages/core/agent-loop`
+- ✅ **[ast-export-removed]** `packages/core/session`
+- ✅ **[ast-export-removed]** `packages/core/session`
+- ✅ **[ast-export-removed]** `packages/core/session`
+- ✅ **[ast-export-removed]** `packages/core/session`
+- ✅ **[ast-export-removed]** `packages/core/session`
+- ✅ **[ast-export-removed]** `packages/core/system-prompt`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-native`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc`
+- ✅ **[ast-export-removed]** `packages/core/tools`
+- ✅ **[ast-export-removed]** `packages/core/tools`
+- ✅ **[ast-export-removed]** `packages/core/tools`
+- ✅ **[ast-export-removed]** `packages/core/tools`
+- ✅ **[ast-export-removed]** `packages/document/office-kit`
+- ✅ **[ast-export-removed]** `packages/document/tool-office`
+- ✅ **[ast-export-removed]** `packages/document/tool-office`
+- ✅ **[ast-export-removed]** `packages/experimental/action-cards`
+- ✅ **[ast-export-removed]** `packages/experimental/action-cards`
+- ✅ **[ast-export-removed]** `packages/experimental/action-cards`
+- ✅ **[ast-export-removed]** `packages/experimental/action-cards`
+- ✅ **[ast-export-removed]** `packages/experimental/action-cards`
+- ✅ **[ast-export-removed]** `packages/experimental/action-cards`
+- ✅ **[ast-export-removed]** `packages/experimental/action-cards`
+- ✅ **[ast-export-removed]** `packages/experimental/client-ui-forge`
+- ✅ **[ast-export-removed]** `packages/experimental/cua`
+- ✅ **[ast-export-removed]** `packages/experimental/cua`
+- ✅ **[ast-export-removed]** `packages/experimental/forge`
+- ✅ **[ast-export-removed]** `packages/experimental/hooks-codex`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/feedback/message-feedback`
+- ✅ **[ast-export-removed]** `packages/feedback/message-feedback`
+- ✅ **[ast-export-removed]** `packages/feedback/message-feedback`
+- ✅ **[ast-export-removed]** `packages/feedback/message-feedback`
+- ✅ **[ast-export-removed]** `packages/feedback/message-feedback`
+- ✅ **[ast-export-removed]** `packages/feedback/message-feedback`
+- ✅ **[ast-export-removed]** `packages/feedback/message-feedback`
+- ✅ **[ast-export-removed]** `packages/fs/fs-local`
+- ✅ **[ast-export-removed]** `packages/host/directory-picker-auto`
+- ✅ **[ast-export-removed]** `packages/host/frontend-static`
+- ✅ **[ast-export-removed]** `packages/host/open-in-app`
+- ✅ **[ast-export-removed]** `packages/host/open-in-app`
+- ✅ **[ast-export-removed]** `packages/llm/llm-deepseek-account`
+- ✅ **[ast-export-removed]** `packages/llm/llm-deepseek-api-key`
+- ✅ **[ast-export-removed]** `packages/llm/llm`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-client`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-manager`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-manager`
+- ✅ **[ast-export-removed]** `packages/plan/plan-mode`
+- ✅ **[ast-export-removed]** `packages/ptc-runtime/ptc-runtime`
+- ✅ **[ast-export-removed]** `packages/ptc-runtime/ptc-runtime`
+- ✅ **[ast-export-removed]** `packages/session/session-persistence-jsonl`
+- ✅ **[ast-export-removed]** `packages/session/session-persistence-jsonl`
+- ✅ **[ast-export-removed]** `packages/skill/skill-office`
+- ✅ **[ast-export-removed]** `packages/skill/tool-skill`
+- ✅ **[ast-export-removed]** `packages/subagent/tool-subagent-control`
+- ✅ **[ast-export-removed]** `packages/subagent/tool-subagent`
+- ✅ **[ast-export-removed]** `packages/subagent/tool-subagent`
+- ✅ **[ast-export-removed]** `packages/subagent/tool-subagent`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-search-deepseek`
+- ✅ **[ast-export-removed]** `packages/api/session-controller/src/types.ts`
+- ✅ **[ast-export-removed]** `packages/api/session-controller/src/types.ts`
+- ✅ **[ast-export-removed]** `packages/api/session-controller/src/types.ts`
+- ✅ **[ast-export-removed]** `packages/api/session-controller/src/file-references.ts`
+- ✅ **[ast-export-removed]** `packages/attachment/attachment-local/src/request-image.ts`
+- ✅ **[ast-export-removed]** `packages/client/connection/src/rpc.ts`
+- ✅ **[ast-export-removed]** `packages/client/connection/src/rpc.ts`
+- ✅ **[ast-export-removed]** `packages/client/connection/src/rpc.ts`
+- ✅ **[ast-export-removed]** `packages/client/connection/src/rpc.ts`
+- ✅ **[ast-export-removed]** `packages/client/connection/src/rpc-host.ts`
+- ✅ **[ast-export-removed]** `packages/client/hmr/src/events.ts`
+- ✅ **[ast-export-removed]** `packages/client/hmr/src/events.ts`
+- ✅ **[ast-export-removed]** `packages/client/hmr/src/events.ts`
+- ✅ **[ast-signature-changed]** `packages/client/modules/src/client/manifest.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-account-notifications/src/config.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/operations.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/sequence.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/sequence.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/sequence.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/sequence.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/sequence.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/sequence.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/sequence.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/sequence.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/sequence.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/sequence.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/sequence.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/sequence.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/sequence.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/tree.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/constraints.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/constraints.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/constraints.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/constraints.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/constraints.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/constraints.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/constraints.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/constraints.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/constraints.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/constraints.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/constraints.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/constraints.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/constraints.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/geometry.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/planner.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/controller.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/controller.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/controller.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/initial.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/initial.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/initial.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/initial.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/engine/initial.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/adapter.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/adapter.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/adapter.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/contract/adapter.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/DockSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-dockkit/src/components/FloatLayer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/CodeToolbar.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/CodeToolbar.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/CodeToolbar.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/CodeToolbar.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/CodeToolbar.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/UserMessageBubble.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/UserMessageBubble.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/StateDot.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/StateDot.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/StateDot.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/StateDot.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/StateDot.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/StateDot.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DisclosureRow.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DisclosureRow.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DisclosureRow.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DisclosureRow.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DisclosureRow.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DisclosureRow.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/AnimatedRows.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/AnimatedRows.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/AnimatedRows.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/AnimatedRows.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/AnimatedRows.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/AnimatedRows.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/AnimatedRows.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/AnimatedRows.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/AnimatedRows.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/AnimatedRows.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/AnimatedRows.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/AnimatedRows.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/AnimatedRows.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/useRowDragPreview.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/useRowDragPreview.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/useRowDragPreview.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/TextShimmer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/TextShimmer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/TextShimmer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/TextShimmer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/TextShimmer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/TextShimmer.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Button.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Button.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ZoomControls.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ZoomControls.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ZoomControls.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ZoomControls.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ZoomControls.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/document-zoom.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/document-zoom.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Pill.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SegmentedTabs.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SegmentedTabs.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SegmentedTabs.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SegmentedTabs.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SegmentedTabs.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SegmentedTabs.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tag.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tag.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/PathLabel.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/PathLabel.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/PathLabel.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/PathLabel.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Switch.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SegmentedControl.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SegmentedControl.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SegmentedControl.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SegmentedControl.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SegmentedControl.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Checkbox.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Input.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/InlineEditor.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/InlineEditor.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Menu.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/MenuSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/MenuSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/MenuSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/MenuSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/MenuSurface.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/MenuGroup.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/MenuGroup.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/MenuGroup.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/MenuGroup.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/MenuGroup.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/MenuGroup.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/MenuGroup.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/MenuGroup.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/MenuGroup.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/useAnchoredMaxHeight.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/useAnchoredMaxHeight.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/useDismissOnOutsidePointer.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/useDismissOnOutsidePointer.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCard.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCardGroup.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCardGroup.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCardGroup.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCardGroup.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCardGroup.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCardGroup.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/HoverCardGroup.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/pointer-grace.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/pointer-grace.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/pointer-grace.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/pointer-grace.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ShortcutKeys.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/keyboard-composition.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/keyboard-composition.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/keyboard-composition.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/focus.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/focus.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/focus.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/focus.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/focus.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/useModalLayer.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/useModalLayer.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/useModalLayer.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/useModalLayer.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/useModalLayer.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/useModalLayer.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/useModalLayer.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/useModalLayer.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/useModalLayer.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/useModalLayer.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Modal.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Modal.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Modal.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Modal.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/RiskConfirmation.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/RiskConfirmation.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ConnectionIndicator.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ConnectionIndicator.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ConnectionIndicator.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ConnectionIndicator.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ConnectionIndicator.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ConnectionIndicator.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FishLogo.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FishLogo.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FishLogo.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/BrandWordmark.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/BrandWordmark.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/PermissionIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/PermissionIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/PermissionIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/PermissionIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/PermissionIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/PermissionIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/PermissionIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/PermissionIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/PermissionIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/PermissionIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/PermissionIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/PermissionIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/PermissionIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReferenceIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReferenceIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReferenceIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReferenceIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReferenceIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReferenceIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/LinkIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/LinkIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/LinkIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/LinkIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/LinkIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/LinkIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/LinkIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/LinkIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/LinkIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/LinkIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/FileTypeIcon.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/user-text.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/user-text.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/user-text.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/user-text.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/user-text.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Tooltip.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/input-modality.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/input-modality.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/input-modality.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/input-modality.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/input-modality.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/input-modality.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Toast.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Toast.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Toast.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Toast.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/Toast.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/file-size.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/file-size.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/file-size.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/file-size.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/clipboard.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/clipboard.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/file-drag-actions.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/file-drag-actions.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/file-drag-actions.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DraggableImage.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DraggableImage.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/use-clipboard-copy.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/use-clipboard-copy.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/use-clipboard-copy.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/use-clipboard-copy.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/use-clipboard-copy.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/SettingsForm.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/SettingsForm.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/SettingsForm.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/SettingsForm.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/fields.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/fields.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/fields.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/fields.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/fields.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/form-model.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/form-model.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/form-model.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/form-model.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/form-model.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/form-model.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/form-model.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/form-model.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/form-model.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/form-model.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/form-model.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/form-model.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/form-model.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/form-model.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/settings-form/form-model.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/code-highlighting.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/code-highlighting.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/relative-time.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/relative-time.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/relative-time.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/relative-time.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/relative-time.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/relative-time.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/rank-by-name.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/rank-by-name.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/rank-by-name.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/rank-by-name.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/rank-by-name.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/rank-by-name.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/rank-by-name.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/rank-by-name.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/rank-by-name.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/darwin-desktop.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/JsonTree.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/TerminalBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/TerminalBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/TerminalBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/TerminalBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/TerminalBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/TerminalBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/TerminalBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/TerminalBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/TerminalBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/TerminalBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/TerminalBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/TerminalBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/CommandText.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/CommandText.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/CommandText.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReadBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReadBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReadBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReadBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReadBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReadBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReadBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReadBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReadBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReadBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReadBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReadBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReadBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ReadBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DiffBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DiffBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DiffBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DiffBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DiffBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DiffBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DiffBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DiffBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DiffBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DiffBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DiffBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DiffBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DiffBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DiffBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DiffBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SearchBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SearchBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SearchBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SearchBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SearchBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SearchBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SearchBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SearchBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SearchBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SearchBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SearchBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SearchBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SearchBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SearchBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SearchBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SearchBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SearchBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/SearchBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/WebBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/WebBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/WebBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/WebBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/WebBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/WebBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/WebBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/WebBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/WebBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/WebBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/WebBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/WebBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/CodeBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/CodeBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/CodeBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/CodeBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/CodeBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/CodeBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/CodeBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/CodeBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/CodeBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/CodeBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/CodeBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/CodeBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/CodeBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/CodeBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/CodeBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/CodeBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/CodeBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/FenceBlocks.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/FenceBlocks.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/FenceBlocks.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/JsonBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/JsonBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/JsonBlock.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/MarkdownDelegate.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/MarkdownDelegate.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/MarkdownDelegate.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/MarkdownDelegate.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/MarkdownDelegate.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/MarkdownDelegate.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/MarkdownDelegate.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/MarkdownDelegate.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/MarkdownDelegate.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DetailDocument.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DetailDocument.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DetailDocument.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DetailDocument.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DetailDocument.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DetailDocument.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DetailDocument.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/DetailDocument.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/MarkdownText.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/MarkdownText.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/MarkdownText.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/MarkdownText.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/MarkdownText.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/MarkdownText.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/MarkdownText.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/MarkdownText.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/MarkdownText.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/plain-text.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/plain-text.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/plain-text.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/plain-text.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/plain-text.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/plain-text.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/plain-text.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/index.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/plugin-artwork.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/plugin-artwork.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/plugin-artwork.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/plugin-artwork.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/plugin-artwork.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/plugin-artwork.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/guide-artwork.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/guide-artwork.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ImageLightbox.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ImageLightbox.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/ImageLightbox.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/QuotePreview.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/QuotePreview.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/QuotePreview.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/QuotePreview.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/QuotePreview.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/QuotePreview.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/quote-text.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-settings-models/src/onboarding-config.ts`
+- ✅ **[ast-export-removed]** `packages/core/session/src/types.ts`
+- ✅ **[ast-export-removed]** `packages/core/session/src/types.ts`
+- ✅ **[ast-export-removed]** `packages/core/session/src/types.ts`
+- ✅ **[ast-export-removed]** `packages/core/session/src/request-header.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/ts-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-signature-changed]** `packages/experimental/environment/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tools/src/contracts.ts`
+- ✅ **[ast-export-removed]** `packages/core/tools/src/contracts.ts`
+- ✅ **[ast-export-removed]** `packages/core/tools/src/contracts.ts`
+- ✅ **[ast-export-removed]** `packages/core/tools/src/contracts.ts`
+- ✅ **[ast-export-removed]** `packages/core/tools/src/executor.ts`
+- ✅ **[ast-export-removed]** `packages/core/tools/src/executor.ts`
+- ✅ **[ast-export-removed]** `packages/core/tools/src/executor.ts`
+- ✅ **[ast-export-removed]** `packages/core/tools/src/executor.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/client-ui-forge/src/types.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/cua/src/types.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/cua/src/types.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/cua/src/types.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/cua/src/types.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/cua/src/types.ts`
+- ✅ **[ast-signature-changed]** `packages/experimental/cua/src/types.ts`
+- ✅ **[ast-signature-changed]** `packages/experimental/cua/src/types.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/liveshare/src/host/share-host.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/liveshare/src/host/share-host.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-signature-changed]** `packages/experimental/webworker-runtime/src/worker-host.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/feedback/message-feedback/src/types.ts`
+- ✅ **[ast-export-removed]** `packages/fs/tool-fs-search/src/search-core.ts`
+- ✅ **[ast-signature-changed]** `packages/llm/deepseek-llm-api-extensions/src/types.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-deepseek/src/credential.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-deepseek/src/credential.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-deepseek/src/credential.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-deepseek/src/credential.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-deepseek/src/request-pricing.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/config.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm/src/content.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/host.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/host.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/host.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/host.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/host.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/instance.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/instance.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/instance.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/instance.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/instance.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/instance.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/instance.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/connection.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/connection.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/connection.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/connection.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/connection.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/connection.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/connection.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/connection.ts`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-client/src/templates.ts`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-client/src/templates.ts`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-client/src/templates.ts`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-client/src/templates.ts`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-client/src/templates.ts`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-client/src/templates.ts`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-client/src/templates.ts`
+- ✅ **[ast-export-removed]** `packages/subagent/subagent/src/child-agent.ts`
+- ✅ **[ast-export-removed]** `packages/test-support/client-runtime/src/sessions.ts`
+- ✅ **[ast-export-removed]** `packages/test-support/client-runtime/src/sessions.ts`
+- ✅ **[ast-export-removed]** `packages/test-support/client-runtime/src/sessions.ts`
+- ✅ **[ast-export-removed]** `packages/test-support/session-snapshot/src/normalize.ts`
+- ✅ **[ast-signature-changed]** `packages/web/web-search-deepseek/src/provider.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/code-file-types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/code-file-types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/code-file-types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/code-file-types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/code-file-types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/code-file-types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/code-file-types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/code-file-types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/code-file-types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/code-file-types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/code-file-types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/code-file-types.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/tooltip-placement.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/tooltip-placement.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/tooltip-placement.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/tooltip-placement.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/tooltip-placement.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/tooltip-placement.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/tooltip-placement.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/markdown/render.tsx`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/props.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/artwork.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/artwork.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/artwork.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/artwork.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/artwork.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/artwork.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/artwork.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/artwork.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/artwork.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/icons/artwork.ts`
+- ✅ **[ast-signature-changed]** `packages/experimental/liveshare/src/host/relay-authority.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/liveshare/src/host/tunnel-supervision.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/liveshare/src/host/tunnel-supervision.ts`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-client-connection`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-cua-macos`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-cua-macos`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-cua-macos`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-cua-macos`
+- ✅ **[config-field-type-changed]** `config:@deepseek-ai/dsh-experimental-forge-github`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-ptc-runtime-python`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-ptc-runtime-python`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-ptc-runtime-python`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-ptc-runtime-python`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-ptc-runtime-python`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-ptc-runtime-python`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-ptc-runtime-python`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-tool-executor-ptc`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-tool-executor-ptc`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-tool-office`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-tool-office`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-tool-office`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-tool-office`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-tool-office`
+
+### ⚠️ 需人工确认（依赖面有交集但未定位到具体行，133 条）
+
+以下条目涉及的包名/服务名出现在你的依赖面中（可能只是同名词），但源码里没有直接引用行——请对照确认：
+
+- ⚠️ **[package-removed]** `packages/client/ui-slots` — 包被移除或不再是独立包
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SlotMap（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SlotFactoryMap（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: LocaleNamespaceMap（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: ResourceProtocolMap（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: Translate（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: CommonKeyOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: LocaleKeysOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: TranslateNS（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: LocaleDictOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: PropsLocale（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SlotKind（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SlotScope（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SlotScopeTargetMap（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SlotEntryDef（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryLocalSlotDef（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SlotFactoryDef（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SlotSpec（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: ChildrenDecl（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: OwnerOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: EntryKeyOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: KeyPropsOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: HookContextOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SlotInjectOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: ScopeOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SessionStandardProps（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SessionMaybeStandardProps（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: GlobalStandardProps（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SessionIdOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: ScopeStandardProps（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: PropsRuntime（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: RenderOpts（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: ChainRenderOpts（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: HocRenderOpts（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: ChainSelect（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: ChainKeysOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: HocKeysOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: ContextualKeysOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: OrdinaryKeysOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: RenderSlotFn（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: MatchedShare（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: HocShare（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SessionAreaProps（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SessionProviderComponent（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: PropsRenderSlots（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SlotComponent（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryDefOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryInputPropsOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryChildrenOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryStoreOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryInjectOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryLocaleOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryLocalSlotsOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryLocalNameOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryLocalDefOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryLocalInputPropsOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryRenderPropsOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryRegistrationPropsOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryComponentPropsOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryLocalComponentPropsOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryLocalComponent（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: UseFactorySlot（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: RenderFactorySlot（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: PropsRenderFactories（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: HooksSources（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: KeyedHooksSources（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: KeyedSnapshotSelectorHook（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: StandardPropsOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SlotHookFactory（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: BoundHookOf（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: PropsSlotHooks（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SlotInjectFace（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: PropsHooks（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: PropsKeyedHooks（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: InjectFace（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: ComposedProps（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: InjectParams（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryInjectParams（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryField（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: RuntimeFactorySlots（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryInjectCollisionKeys（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryInputCollisionKeys（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryLocalCollisionKeys（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryRegistrationLocalScopeCollisionKeys（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryCollisionCheck（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryChildMismatchKeys（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryChildrenCheck（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: RegisterFactoryOptions（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: RegisterFactory（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: StoredFactory（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SlotLabel（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: KindOptions（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: RendersCheck（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: BaseOptions（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: StoredEntry（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: resolveSlotLabel（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: ErasedOptions（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SlotRecord（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: FactoryRecord（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: NO_ENTRIES（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: LiveSlotOccupant（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: LiveSlotNode（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: LiveFactoryNode（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: LiveCompositionNode（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: hocCell（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: SlotCore（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: childRecord（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: priority（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: occupantHint（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: occupant（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: childRec（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: heads（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: seenCells（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: buildSlot（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: buildFactory（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: nodeName（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: slots（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: factories（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots` — 导出（含 re-export）删除: doomed（原声明于 packages/client/ui-slots/src/index.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots/src/renderer.ts` — 导出（含 re-export）删除: LocaleFace（原声明于 packages/client/ui-slots/src/renderer.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots/src/renderer.ts` — 导出（含 re-export）删除: HostObservable（原声明于 packages/client/ui-slots/src/renderer.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots/src/renderer.ts` — 导出（含 re-export）删除: standardHookPropName（原声明于 packages/client/ui-slots/src/renderer.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots/src/renderer.ts` — 导出（含 re-export）删除: StoreInstanceLike（原声明于 packages/client/ui-slots/src/renderer.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots/src/renderer.ts` — 导出（含 re-export）删除: KeyedStandardSource（原声明于 packages/client/ui-slots/src/renderer.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots/src/renderer.ts` — 导出（含 re-export）删除: StandardSourceBinding（原声明于 packages/client/ui-slots/src/renderer.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots/src/renderer.ts` — 导出（含 re-export）删除: ScopedStandardSourceBinding（原声明于 packages/client/ui-slots/src/renderer.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots/src/renderer.ts` — 导出（含 re-export）删除: SlotScopeAdapter（原声明于 packages/client/ui-slots/src/renderer.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots/src/renderer.ts` — 导出（含 re-export）删除: RootStandardSourceContribution（原声明于 packages/client/ui-slots/src/renderer.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots/src/renderer.ts` — 导出（含 re-export）删除: SlotRendererHost（原声明于 packages/client/ui-slots/src/renderer.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots/src/renderer.ts` — 导出（含 re-export）删除: SlotRenderer（原声明于 packages/client/ui-slots/src/renderer.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots/src/renderer.ts` — 导出（含 re-export）删除: StaleAuthorizationError（原声明于 packages/client/ui-slots/src/renderer.ts）
+- ⚠️ **[ast-export-removed]** `packages/client/ui-slots/src/renderer.ts` — 导出（含 re-export）删除: SlotOwnershipError（原声明于 packages/client/ui-slots/src/renderer.ts）
+- ⚠️ **[ast-export-removed]** `packages/typert/generator/src/cordis-catalog.ts` — 导出（含 re-export）删除: ambiguous（原声明于 packages/typert/generator/src/cordis-catalog.ts）
+
+## 建议动作
+
+1. 逐条处理「改动点」：对照 report 里被删符号/字段，查官方 `docs/upgrade-guide/` 与新版 `docs/cordis-api` 里的替代物；
+2. 处理完在本仓库重跑 diff-api 确认下轮报告不再命中；
+3. 行为级变化（文档大改/升级指南）无法靠文本扫描兜底，按「风险点」提示人工读对应文档。

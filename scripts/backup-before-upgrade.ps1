@@ -50,6 +50,23 @@ $ver = 'unknown'
 if ($Runtime) {
   $pkg = Join-Path $Runtime 'node_modules\@deepseek-ai\dsh\package.json'
   if (Test-Path $pkg) { $ver = (Get-Content $pkg -Raw | ConvertFrom-Json).version }
+  elseif (Test-Path (Join-Path $Runtime 'app.asar')) {
+    # Desktop 0.7.x 起内核在 app.asar 内，PowerShell 读不了：借 DSH_NODE_EXECUTABLE（Electron 运行时）读版本号。
+    $pkg = Join-Path $Runtime 'app.asar\node_modules\@deepseek-ai\dsh\package.json'
+    if ($env:DSH_NODE_EXECUTABLE -and (Test-Path $env:DSH_NODE_EXECUTABLE)) {
+      $psi = [System.Diagnostics.ProcessStartInfo]::new($env:DSH_NODE_EXECUTABLE)
+      $psi.UseShellExecute = $false
+      $psi.RedirectStandardOutput = $true
+      $psi.RedirectStandardError = $true
+      $psi.StandardOutputEncoding = [System.Text.Encoding]::UTF8
+      foreach ($a in @('-e', "console.log(JSON.parse(require('node:fs').readFileSync(process.argv[1],'utf8')).version)", $pkg)) { $psi.ArgumentList.Add($a) }
+      $psi.Environment['ELECTRON_RUN_AS_NODE'] = '1'
+      $proc = [System.Diagnostics.Process]::Start($psi)
+      $v = $proc.StandardOutput.ReadToEnd()
+      $proc.WaitForExit()
+      if ($proc.ExitCode -eq 0 -and $v.Trim()) { $ver = $v.Trim() }
+    }
+  }
   if (Test-Path 'scripts/audit-local.mjs') {
     node scripts/audit-local.mjs --runtime $Runtime --out (Join-Path $OutDir 'audit-baseline.md') 2>$null | Out-Null
   }

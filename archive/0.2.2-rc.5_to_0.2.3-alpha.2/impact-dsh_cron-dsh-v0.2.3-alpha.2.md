@@ -1,0 +1,405 @@
+# 插件升级影响分析：dsh_cron × DSH `dsh-v0.2.2-rc.5` → `dsh-v0.2.3-alpha.2`
+
+> 基于 report.json（11/27/2026 01:12:36）扫描 `D:\projects\dsh_cron`（11 个文件）
+> 结论：**改动点 18 处 · 风险点 0 处 · 未命中 breaking 356 条（其中自动复核通过 356 条）**
+
+## 一、改动点（breaking 命中，必须处理）
+
+### [package-removed] `packages/client/ui-settings-plugins` — 包被移除或不再是独立包
+
+- `..\dsh_cron\DESIGN.md:312`：`ui-settings-plugins 的 ConfigurablePluginsTab）→ 调整 register 参数`
+
+### [package-removed] `packages/credentials/deepseek-account` — 包被移除或不再是独立包
+
+- `..\dsh_cron\history.json:4600`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4610`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4620`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4630`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4640`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4650`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4660`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4670`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4680`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4690`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4700`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4710`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4720`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4730`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4740`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4750`：`"provider": "deepseek-account",`
+- `..\dsh_cron\history.json:4760`：`"provider": "deepseek-account",`
+
+## 二、风险点
+
+warning 级条目在你的代码中零命中。
+
+## 三、未命中 breaking 的自动复核
+
+复核依据：插件 DSH 依赖面（import 模块 + inject 服务名，共 9 个标识）与各 breaking 条目的路径片段求交集。
+
+### ✅ 自动复核通过（依赖面零交集，356 条）
+
+以下条目涉及的包/文档/配置在你的依赖面中**完全没有出现**，且全文文本扫描零引用，可判定与本插件无关：
+
+- ✅ **[package-removed]** `packages/client/ui-settings-plugin-inventory`
+- ✅ **[package-removed]** `packages/experimental/action-cards`
+- ✅ **[package-removed]** `packages/experimental/client-ui-action-cards`
+- ✅ **[package-removed]** `packages/experimental/client-ui-creation-recommendations`
+- ✅ **[package-removed]** `packages/experimental/client-ui-plugin-recommendations`
+- ✅ **[package-removed]** `packages/experimental/creation-recommendations`
+- ✅ **[package-removed]** `packages/experimental/personalized-recommendations`
+- ✅ **[package-removed]** `packages/experimental/plugin-recommendations`
+- ✅ **[package-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[package-removed]** `packages/session/tool-working-directory`
+- ✅ **[config-scope-removed]** `config:@deepseek-ai/dsh-experimental-cua-macos`
+- ✅ **[config-scope-removed]** `config:@deepseek-ai/dsh-experimental-ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/api/session-controller`
+- ✅ **[ast-export-removed]** `packages/api/session-controller`
+- ✅ **[ast-export-removed]** `packages/boot/app-boot`
+- ✅ **[ast-export-removed]** `packages/boot/app-boot`
+- ✅ **[ast-export-removed]** `packages/bundle/web-app`
+- ✅ **[ast-export-removed]** `packages/bundle/web-app`
+- ✅ **[ast-export-removed]** `packages/client/connection`
+- ✅ **[ast-export-removed]** `packages/client/hmr`
+- ✅ **[ast-export-removed]** `packages/client/hmr`
+- ✅ **[ast-export-removed]** `packages/client/hmr`
+- ✅ **[ast-export-removed]** `packages/client/hmr`
+- ✅ **[ast-export-removed]** `packages/client/hmr`
+- ✅ **[ast-export-removed]** `packages/core/session`
+- ✅ **[ast-export-removed]** `packages/core/system-prompt`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc`
+- ✅ **[ast-export-removed]** `packages/experimental/action-cards`
+- ✅ **[ast-export-removed]** `packages/experimental/action-cards`
+- ✅ **[ast-export-removed]** `packages/experimental/action-cards`
+- ✅ **[ast-export-removed]** `packages/experimental/action-cards`
+- ✅ **[ast-export-removed]** `packages/experimental/action-cards`
+- ✅ **[ast-export-removed]** `packages/experimental/action-cards`
+- ✅ **[ast-export-removed]** `packages/experimental/action-cards`
+- ✅ **[ast-export-removed]** `packages/experimental/client-ui-forge`
+- ✅ **[ast-export-removed]** `packages/experimental/cua`
+- ✅ **[ast-export-removed]** `packages/experimental/cua`
+- ✅ **[ast-export-removed]** `packages/experimental/forge`
+- ✅ **[ast-export-removed]** `packages/experimental/hooks-codex`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python`
+- ✅ **[ast-export-removed]** `packages/host/frontend-static`
+- ✅ **[ast-export-removed]** `packages/host/open-in-app`
+- ✅ **[ast-export-removed]** `packages/host/open-in-app`
+- ✅ **[ast-export-removed]** `packages/llm/llm-deepseek-account`
+- ✅ **[ast-export-removed]** `packages/llm/llm-deepseek-api-key`
+- ✅ **[ast-export-removed]** `packages/llm/llm`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-client`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-manager`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-manager`
+- ✅ **[ast-export-removed]** `packages/plan/plan-mode`
+- ✅ **[ast-export-removed]** `packages/ptc-runtime/ptc-runtime`
+- ✅ **[ast-export-removed]** `packages/ptc-runtime/ptc-runtime`
+- ✅ **[ast-export-removed]** `packages/session/session-persistence-jsonl`
+- ✅ **[ast-export-removed]** `packages/skill/skill-office`
+- ✅ **[ast-export-removed]** `packages/subagent/tool-subagent`
+- ✅ **[ast-export-removed]** `packages/subagent/tool-subagent`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-deepseek-api`
+- ✅ **[ast-export-removed]** `packages/web/web-search-deepseek`
+- ✅ **[ast-export-removed]** `packages/attachment/attachment-local/src/request-image.ts`
+- ✅ **[ast-export-removed]** `packages/client/connection/src/rpc.ts`
+- ✅ **[ast-export-removed]** `packages/client/connection/src/rpc.ts`
+- ✅ **[ast-export-removed]** `packages/client/connection/src/rpc.ts`
+- ✅ **[ast-export-removed]** `packages/client/connection/src/rpc.ts`
+- ✅ **[ast-export-removed]** `packages/client/connection/src/rpc-host.ts`
+- ✅ **[ast-export-removed]** `packages/client/hmr/src/events.ts`
+- ✅ **[ast-export-removed]** `packages/client/hmr/src/events.ts`
+- ✅ **[ast-export-removed]** `packages/client/hmr/src/events.ts`
+- ✅ **[ast-signature-changed]** `packages/client/modules/src/client/manifest.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-account-notifications/src/config.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/rank-by-name.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/rank-by-name.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/rank-by-name.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/rank-by-name.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/rank-by-name.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/rank-by-name.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/rank-by-name.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/rank-by-name.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-primitives/src/rank-by-name.ts`
+- ✅ **[ast-export-removed]** `packages/client/ui-settings-models/src/onboarding-config.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/ts-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-signature-changed]** `packages/experimental/liveshare-protocol/src/tunnel-protocol.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/core/tool-executor-ptc/src/py-types.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/client-ui-forge/src/types.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/cua/src/types.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/cua/src/types.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/cua/src/types.ts`
+- ✅ **[ast-signature-changed]** `packages/experimental/cua/src/types.ts`
+- ✅ **[ast-signature-changed]** `packages/experimental/cua/src/types.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-signature-changed]** `packages/experimental/webworker-runtime/src/worker-host.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/experimental/ptc-runtime-python/src/protocol.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-deepseek/src/credential.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-deepseek/src/credential.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-deepseek/src/credential.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-deepseek/src/credential.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-deepseek/src/request-pricing.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/config.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm-pi-ai/src/auth.ts`
+- ✅ **[ast-export-removed]** `packages/llm/llm/src/content.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/host.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/host.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/host.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/host.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/host.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/framing.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/translate.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/instance.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/instance.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/instance.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/instance.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/instance.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/instance.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/instance.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/connection.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/connection.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/connection.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/connection.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/connection.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/connection.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/connection.ts`
+- ✅ **[ast-export-removed]** `packages/lsp/lsp-stdio/src/connection.ts`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-client/src/templates.ts`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-client/src/templates.ts`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-client/src/templates.ts`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-client/src/templates.ts`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-client/src/templates.ts`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-client/src/templates.ts`
+- ✅ **[ast-export-removed]** `packages/mcp/mcp-client/src/templates.ts`
+- ✅ **[ast-export-removed]** `packages/test-support/client-runtime/src/sessions.ts`
+- ✅ **[ast-export-removed]** `packages/test-support/client-runtime/src/sessions.ts`
+- ✅ **[ast-export-removed]** `packages/test-support/client-runtime/src/sessions.ts`
+- ✅ **[ast-export-removed]** `packages/test-support/session-snapshot/src/normalize.ts`
+- ✅ **[ast-signature-changed]** `packages/web/web-search-deepseek/src/provider.ts`
+- ✅ **[ast-signature-changed]** `packages/experimental/liveshare/src/host/relay-authority.ts`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-client-connection`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-cua-macos`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-cua-macos`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-cua-macos`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-cua-macos`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-ptc-runtime-python`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-ptc-runtime-python`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-ptc-runtime-python`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-ptc-runtime-python`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-ptc-runtime-python`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-ptc-runtime-python`
+- ✅ **[config-field-removed]** `config:@deepseek-ai/dsh-experimental-ptc-runtime-python`
+
+## 建议动作
+
+1. 逐条处理「改动点」：对照 report 里被删符号/字段，查官方 `docs/upgrade-guide/` 与新版 `docs/cordis-api` 里的替代物；
+2. 处理完在本仓库重跑 diff-api 确认下轮报告不再命中；
+3. 行为级变化（文档大改/升级指南）无法靠文本扫描兜底，按「风险点」提示人工读对应文档。
