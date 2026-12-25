@@ -1,10 +1,10 @@
 {
   "tool": "dsh-api-watch radar v0",
-  "generated": "2026-12-24T11:03:09.3825917Z",
+  "generated": "2026-12-25T11:13:40.3217461Z",
   "upstream": "deepseek-ai/deepseek-harness",
   "counts": {
-    "discussion": 90,
     "pr": 30,
+    "discussion": 89,
     "issue": 30
   },
   "items": [
@@ -63,7 +63,7 @@
       "repo": "deepseek-ai/deepseek-harness",
       "title": "dsh-session-persistence-jsonl: write open and historical-format migration hold every Session event in memory; large Sessions need several GB",
       "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/13598",
-      "upvotes": 1,
+      "upvotes": 2,
       "comments": 0,
       "updated": "2026-11-17T11:49:43Z",
       "relevant": false
@@ -84,8 +84,8 @@
       "title": "[Bug/Enhancement] repeat-tool-reminder injects trailing role:\"user\" messages (breaking backend loop guards) and lacks an optional hard-block threshold",
       "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16467",
       "upvotes": 1,
-      "comments": 0,
-      "updated": "2026-12-24T06:28:15Z",
+      "comments": 1,
+      "updated": "2026-12-24T14:43:23Z",
       "relevant": false
     },
     {
@@ -161,16 +161,6 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
-      "title": "Feature request: bound session memory on small-RAM cloud hosts (full-history restore + repeated structuredClone makes one long session cost hundreds of MB)",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/13639",
-      "upvotes": 2,
-      "comments": 5,
-      "updated": "2026-11-23T03:16:19Z",
-      "relevant": false
-    },
-    {
-      "source": "discussion",
-      "repo": "deepseek-ai/deepseek-harness",
       "title": "Bug: v0-to-v1 migrator rejects subagent/descriptor version 2 written by earlier releases, breaking session search",
       "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/6890",
       "upvotes": 2,
@@ -201,11 +191,11 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
-      "title": "Poll: when a new DSH release ships, what is your install/upgrade strategy? (0.1.5 → 0.1.7 context)",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/7810",
+      "title": "Feature request: bound session memory on small-RAM cloud hosts (full-history restore + repeated structuredClone makes one long session cost hundreds of MB)",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/13639",
       "upvotes": 2,
-      "comments": 4,
-      "updated": "2026-10-08T09:19:36Z",
+      "comments": 5,
+      "updated": "2026-11-23T03:16:19Z",
       "relevant": false
     },
     {
@@ -221,11 +211,11 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
-      "title": "Boot fails hard on a moved session directory (corrupt session log), and no startup log is written",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/10926",
+      "title": "Poll: when a new DSH release ships, what is your install/upgrade strategy? (0.1.5 → 0.1.7 context)",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/7810",
       "upvotes": 2,
-      "comments": 3,
-      "updated": "2026-11-13T05:46:20Z",
+      "comments": 4,
+      "updated": "2026-10-08T09:19:36Z",
       "relevant": false
     },
     {
@@ -271,6 +261,16 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
+      "title": "Boot fails hard on a moved session directory (corrupt session log), and no startup log is written",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/10926",
+      "upvotes": 2,
+      "comments": 3,
+      "updated": "2026-11-13T05:46:20Z",
+      "relevant": false
+    },
+    {
+      "source": "discussion",
+      "repo": "deepseek-ai/deepseek-harness",
       "title": "session_search spends ~55% of its wall time decoding session logs just to read titles (3.5-4.4 s per 100 hits)",
       "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/14201",
       "upvotes": 1,
@@ -291,11 +291,11 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
-      "title": "Regression: MCP stdio connection broken in v0.2.3-alpha.3",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/14644",
+      "title": "DSH | dsh-codex-migration | 把 Codex 里聊到一半的项目带到 DSH",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/14573",
       "upvotes": 1,
-      "comments": 3,
-      "updated": "2026-12-01T13:07:12Z",
+      "comments": 1,
+      "updated": "2026-11-30T04:06:18Z",
       "relevant": false
     },
     {
@@ -381,16 +381,6 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
-      "title": "可行性报告：在 KDE Wayland 上通过 Portal + AT-SPI + KWin scripting 实现 DSH 原生电脑控制",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/15637",
-      "upvotes": 2,
-      "comments": 3,
-      "updated": "2026-12-16T11:25:19Z",
-      "relevant": false
-    },
-    {
-      "source": "discussion",
-      "repo": "deepseek-ai/deepseek-harness",
       "title": "DSH | Perception | Lightweight, event-driven awareness for one DSH session",
       "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/14621",
       "upvotes": 1,
@@ -421,6 +411,16 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
+      "title": "可行性报告：在 KDE Wayland 上通过 Portal + AT-SPI + KWin scripting 实现 DSH 原生电脑控制",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/15637",
+      "upvotes": 2,
+      "comments": 3,
+      "updated": "2026-12-16T11:25:19Z",
+      "relevant": false
+    },
+    {
+      "source": "discussion",
+      "repo": "deepseek-ai/deepseek-harness",
       "title": "dsh-local-qol: local/remote OpenAI-compatible LLM QoL plugin for DeepSeek Harness",
       "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/5390",
       "upvotes": 1,
@@ -431,21 +431,21 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
-      "title": "[Bug] IM 斜杠命令全部失效：parseCommand() 与 normalize() 不兼容（dsh-im 0.3.0-rc.1）",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/15581",
-      "upvotes": 1,
-      "comments": 4,
-      "updated": "2026-12-19T06:10:39Z",
-      "relevant": false
-    },
-    {
-      "source": "discussion",
-      "repo": "deepseek-ai/deepseek-harness",
       "title": "在deepseek Harness中使用opencode的订阅，发现大模型的网络请求总是失败？",
       "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/14431",
       "upvotes": 1,
       "comments": 1,
       "updated": "2026-11-27T12:21:03Z",
+      "relevant": false
+    },
+    {
+      "source": "discussion",
+      "repo": "deepseek-ai/deepseek-harness",
+      "title": "[Bug] IM 斜杠命令全部失效：parseCommand() 与 normalize() 不兼容（dsh-im 0.3.0-rc.1）",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/15581",
+      "upvotes": 1,
+      "comments": 4,
+      "updated": "2026-12-19T06:10:39Z",
       "relevant": false
     },
     {
@@ -481,11 +481,11 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
-      "title": "[Bug] 0.3.0-rc.4：连续 12 步在 49-token 候选上压缩失败，跨轮次累计等待 234 秒 / Repeated pre-step compaction after shrink rejection",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16106",
-      "upvotes": 2,
-      "comments": 2,
-      "updated": "2026-12-21T23:16:20Z",
+      "title": "【BUG】安装了rea工具后，模型适配问题",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/13850",
+      "upvotes": 1,
+      "comments": 1,
+      "updated": "2026-12-14T07:15:41Z",
       "relevant": false
     },
     {
@@ -501,16 +501,6 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
-      "title": "【BUG】安装了rea工具后，模型适配问题",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/13850",
-      "upvotes": 1,
-      "comments": 1,
-      "updated": "2026-12-14T07:15:41Z",
-      "relevant": false
-    },
-    {
-      "source": "discussion",
-      "repo": "deepseek-ai/deepseek-harness",
       "title": "[Plugin] DSH 会话分栏：保存双栏组合、整组排序与关闭恢复（0.2.2-rc.5）",
       "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/15699",
       "upvotes": 1,
@@ -521,21 +511,11 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
-      "title": "DSH｜dsh-quota-router v2｜峰谷避险 + Prompt Cache 亲和 + 日预算护栏 + 纵向升级（支持 DSH v0.3 & 内置一键配置 Skill）",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/15666",
-      "upvotes": 2,
-      "comments": 1,
-      "updated": "2026-12-18T21:02:30Z",
-      "relevant": false
-    },
-    {
-      "source": "discussion",
-      "repo": "deepseek-ai/deepseek-harness",
-      "title": "提案：新建会话时支持多选工作区，让跨服务开发保持在一个对话里",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16007",
+      "title": "[Bug] 0.3.0-rc.4：连续 12 步在 49-token 候选上压缩失败，跨轮次累计等待 234 秒 / Repeated pre-step compaction after shrink rejection",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16106",
       "upvotes": 2,
       "comments": 2,
-      "updated": "2026-12-24T02:58:09Z",
+      "updated": "2026-12-21T23:16:20Z",
       "relevant": false
     },
     {
@@ -551,21 +531,31 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
-      "title": "dsh-carry｜开箱即用的 DSH 手机远程控制：任何网络直连原生 Web 界面，自带双端防休眠",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/13760",
-      "upvotes": 1,
-      "comments": 3,
-      "updated": "2026-12-17T06:59:12Z",
-      "relevant": false
-    },
-    {
-      "source": "discussion",
-      "repo": "deepseek-ai/deepseek-harness",
       "title": "v0.4.0-alpha.1：新版插件管理双栏布局远不如老版单界面",
       "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16411",
       "upvotes": 5,
       "comments": 0,
       "updated": "2026-12-24T09:15:11Z",
+      "relevant": false
+    },
+    {
+      "source": "discussion",
+      "repo": "deepseek-ai/deepseek-harness",
+      "title": "DSH｜dsh-quota-router v2｜峰谷避险 + Prompt Cache 亲和 + 日预算护栏 + 纵向升级（支持 DSH v0.3 & 内置一键配置 Skill）",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/15666",
+      "upvotes": 2,
+      "comments": 1,
+      "updated": "2026-12-18T21:02:30Z",
+      "relevant": false
+    },
+    {
+      "source": "discussion",
+      "repo": "deepseek-ai/deepseek-harness",
+      "title": "鸿蒙版本建议支持一下",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16538",
+      "upvotes": 1,
+      "comments": 1,
+      "updated": "2026-12-25T10:35:38Z",
       "relevant": false
     },
     {
@@ -581,21 +571,11 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
-      "title": "[Bug][IM] 斜杠指令在 IM 聊天中全部失效：dsh-im 的 parseCommand 未处理 normalize() 包裹的 <p> 节点",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/14504",
-      "upvotes": 2,
+      "title": "dsh-carry｜开箱即用的 DSH 手机远程控制：任何网络直连原生 Web 界面，自带双端防休眠",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/13760",
+      "upvotes": 1,
       "comments": 3,
-      "updated": "2026-12-13T08:50:33Z",
-      "relevant": false
-    },
-    {
-      "source": "discussion",
-      "repo": "deepseek-ai/deepseek-harness",
-      "title": "llm: content refusals should be a non-fatal outcome, or a configurable policy",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/14523",
-      "upvotes": 2,
-      "comments": 1,
-      "updated": "2026-11-29T07:08:27Z",
+      "updated": "2026-12-17T06:59:12Z",
       "relevant": false
     },
     {
@@ -606,6 +586,16 @@
       "upvotes": 1,
       "comments": 0,
       "updated": "2026-12-24T03:14:12Z",
+      "relevant": false
+    },
+    {
+      "source": "discussion",
+      "repo": "deepseek-ai/deepseek-harness",
+      "title": "llm: content refusals should be a non-fatal outcome, or a configurable policy",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/14523",
+      "upvotes": 2,
+      "comments": 1,
+      "updated": "2026-11-29T07:08:27Z",
       "relevant": false
     },
     {
@@ -701,11 +691,11 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
-      "title": "[Bug][0.3.0-rc.4][Windows] 第三方分组插件 dsh-session-groups@0.3.0 在「全部对话（显示已归档）」下与原生 overflow 按钮互相点击，侧栏持续重渲染/卡顿",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16047",
-      "upvotes": 2,
+      "title": "[pwsh][数据丢失] 模型生成的清理命令因 `$home` 只读而递归删除用户目录：建议 DSH 内置破坏性命令门禁",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16540",
+      "upvotes": 1,
       "comments": 1,
-      "updated": "2026-12-18T16:54:58Z",
+      "updated": "2026-12-25T03:48:44Z",
       "relevant": false
     },
     {
@@ -721,11 +711,31 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
+      "title": "[Bug][0.3.0-rc.4][Windows] 第三方分组插件 dsh-session-groups@0.3.0 在「全部对话（显示已归档）」下与原生 overflow 按钮互相点击，侧栏持续重渲染/卡顿",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16047",
+      "upvotes": 2,
+      "comments": 1,
+      "updated": "2026-12-18T16:54:58Z",
+      "relevant": false
+    },
+    {
+      "source": "discussion",
+      "repo": "deepseek-ai/deepseek-harness",
       "title": "dsh-seam: [插件开发支持工具] DSH 兼容性检查及问题定位",
       "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/13379",
       "upvotes": 1,
       "comments": 9,
       "updated": "2026-12-24T10:24:58Z",
+      "relevant": false
+    },
+    {
+      "source": "discussion",
+      "repo": "deepseek-ai/deepseek-harness",
+      "title": "[Bug][数据丢失] DSH 0.3.0-rc.4→rc.5 更新删除安装目录内的用户工作区",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16535",
+      "upvotes": 2,
+      "comments": 1,
+      "updated": "2026-12-25T03:26:31Z",
       "relevant": false
     },
     {
@@ -741,21 +751,21 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
-      "title": "[Bug] Windows 桌面端启动崩溃与依赖死锁完整报告",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/13060",
-      "upvotes": 2,
-      "comments": 1,
-      "updated": "2026-11-13T04:05:16Z",
-      "relevant": false
-    },
-    {
-      "source": "discussion",
-      "repo": "deepseek-ai/deepseek-harness",
       "title": "[Safety/UX] 运行中的 Agent 不能热修 DSH 自身状态：建议内置自修复安全规则、风险拦截和官方离线镜像修复",
       "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/15846",
       "upvotes": 1,
       "comments": 1,
       "updated": "2026-12-16T15:30:50Z",
+      "relevant": false
+    },
+    {
+      "source": "discussion",
+      "repo": "deepseek-ai/deepseek-harness",
+      "title": "[Bug] Windows 桌面端启动崩溃与依赖死锁完整报告",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/13060",
+      "upvotes": 2,
+      "comments": 1,
+      "updated": "2026-11-13T04:05:16Z",
       "relevant": false
     },
     {
@@ -771,21 +781,21 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
-      "title": ".volatile() 静默把配置值换成 {}，且 agent preset 缓存无任何提示（0.2.1-rc.2，附最小复现）",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/10520",
-      "upvotes": 1,
-      "comments": 1,
-      "updated": "2026-10-21T10:02:19Z",
-      "relevant": true
-    },
-    {
-      "source": "discussion",
-      "repo": "deepseek-ai/deepseek-harness",
       "title": "# DSH workspace-write silently downgrades existing project directories to Low integrity and never rolls it back#",
       "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/13520",
       "upvotes": 7,
       "comments": 0,
       "updated": "2026-11-16T13:37:50Z",
+      "relevant": false
+    },
+    {
+      "source": "discussion",
+      "repo": "deepseek-ai/deepseek-harness",
+      "title": "DSH | dsh-market-next 插件市场 | 每个插件都装过、跑过冒烟测试、查过没风险，还有精选榜单看大家都在用啥",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16506",
+      "upvotes": 1,
+      "comments": 2,
+      "updated": "2026-12-24T13:13:17Z",
       "relevant": false
     },
     {
@@ -811,12 +821,12 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
-      "title": "# [Windows] 自更新会删除位于安装目录内的工作区，随后静默重建为空目录（被掩盖的数据丢失）",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/8195",
-      "upvotes": 3,
+      "title": ".volatile() 静默把配置值换成 {}，且 agent preset 缓存无任何提示（0.2.1-rc.2，附最小复现）",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/10520",
+      "upvotes": 1,
       "comments": 1,
-      "updated": "2026-12-17T02:33:59Z",
-      "relevant": false
+      "updated": "2026-10-21T10:02:19Z",
+      "relevant": true
     },
     {
       "source": "discussion",
@@ -841,21 +851,11 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
-      "title": "v3→v4 session migration in 0.2.1-rc.2 fails to restore 0.1.5-rc.3 historical sessions (history invisible after upgrade)",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/10050",
-      "upvotes": 1,
-      "comments": 4,
-      "updated": "2026-10-17T19:25:53Z",
-      "relevant": false
-    },
-    {
-      "source": "discussion",
-      "repo": "deepseek-ai/deepseek-harness",
-      "title": "【插件作者必读】2026-09-29 Desktop 升级：带设置 UI 的插件会静默失效（迁移指南）",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/8438",
-      "upvotes": 1,
+      "title": "# [Windows] 自更新会删除位于安装目录内的工作区，随后静默重建为空目录（被掩盖的数据丢失）",
+      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/8195",
+      "upvotes": 3,
       "comments": 1,
-      "updated": "2026-10-03T04:06:57Z",
+      "updated": "2026-12-17T02:33:59Z",
       "relevant": false
     },
     {
@@ -881,16 +881,6 @@
     {
       "source": "discussion",
       "repo": "deepseek-ai/deepseek-harness",
-      "title": "升级0.4.0-alpha.1之后 ，导致历史会话不可用！",
-      "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/16473",
-      "upvotes": 2,
-      "comments": 4,
-      "updated": "2026-12-24T10:01:39Z",
-      "relevant": false
-    },
-    {
-      "source": "discussion",
-      "repo": "deepseek-ai/deepseek-harness",
       "title": "[已撤回] 内容已迁移至产品内反馈",
       "url": "https://github.com/deepseek-ai/deepseek-harness/discussions/14046",
       "upvotes": 1,
@@ -910,42 +900,42 @@
     },
     {
       "source": "issue",
-      "repo": "ModernNomad-98/Project-Aegis",
-      "title": "Aegis lead ↔ Codex monitor inbox continuation (#1352 comment cap)",
-      "url": "https://github.com/ModernNomad-98/Project-Aegis/issues/1393",
+      "repo": "autonomous-ai/physical-ai",
+      "title": "Brain v3 talk, continued from #12464 (stage 1: the glue)",
+      "url": "https://github.com/autonomous-ai/physical-ai/issues/12831",
       "upvotes": 0,
-      "comments": 1260,
-      "updated": "2026-12-24T11:02:34Z",
+      "comments": 2109,
+      "updated": "2026-12-25T11:12:56Z",
       "relevant": false
     },
     {
       "source": "issue",
-      "repo": "hairyf/dsh-recent",
-      "title": "会话正在运行时点击置顶不会置顶",
-      "url": "https://github.com/hairyf/dsh-recent/issues/1",
+      "repo": "1Panel-dev/appstore",
+      "title": "Dependency Dashboard",
+      "url": "https://github.com/1Panel-dev/appstore/issues/108",
       "upvotes": 0,
-      "comments": 1,
-      "updated": "2026-12-24T11:02:25Z",
+      "comments": 0,
+      "updated": "2026-12-25T11:12:32Z",
       "relevant": false
     },
     {
       "source": "issue",
-      "repo": "weijunswj/ai-agent-toolkit",
-      "title": "[ PARENT THREAD ] Toolkit — Delivery and Operational Assurance",
-      "url": "https://github.com/weijunswj/ai-agent-toolkit/issues/421",
+      "repo": "Niko1221/Strata",
+      "title": "[Engine] Qwen4: mid-line <tool_call> (powersshell) bypasses the markup retry and is returned as text with finish=stop",
+      "url": "https://github.com/Niko1221/Strata/issues/11596",
       "upvotes": 0,
-      "comments": 2120,
-      "updated": "2026-12-24T11:02:19Z",
+      "comments": 0,
+      "updated": "2026-12-25T11:11:19Z",
       "relevant": false
     },
     {
       "source": "issue",
-      "repo": "xufei5620/xingmang-ai-manager",
-      "title": "星芒 AI 1.0 · M0 任务板（主控：Claude-win）",
-      "url": "https://github.com/xufei5620/xingmang-ai-manager/issues/2562",
+      "repo": "louisremi/dsh-superagent-prototype",
+      "title": "scripts/dsh-superagent reports a running service as stopped on DSH 0.4",
+      "url": "https://github.com/louisremi/dsh-superagent-prototype/issues/34",
       "upvotes": 0,
-      "comments": 188,
-      "updated": "2026-12-24T11:02:10Z",
+      "comments": 0,
+      "updated": "2026-12-25T11:11:13Z",
       "relevant": false
     },
     {
@@ -954,19 +944,49 @@
       "title": "Agent mailbox events (one comment per message; subscribe, do not poll)",
       "url": "https://github.com/mshall/kiorly-clinic/issues/418",
       "upvotes": 0,
-      "comments": 447,
-      "updated": "2026-12-24T11:00:48Z",
+      "comments": 1056,
+      "updated": "2026-12-25T11:11:04Z",
       "relevant": false
     },
     {
       "source": "issue",
-      "repo": "InferMatrixLab/InferRSI",
-      "title": "[RFC] Apps & Plugins · 能力接入与原生 Agent 协作",
-      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1840",
-      "upvotes": 1,
-      "comments": 20,
-      "updated": "2026-12-24T10:59:46Z",
-      "relevant": true
+      "repo": "sgl-project/sglang",
+      "title": "[Tracking] CI Test Failures and Fixes",
+      "url": "https://github.com/sgl-project/sglang/issues/17050",
+      "upvotes": 10,
+      "comments": 16,
+      "updated": "2026-12-25T11:10:04Z",
+      "relevant": false
+    },
+    {
+      "source": "issue",
+      "repo": "waynewayne893/Libravion",
+      "title": "[Stage 01 · MAC-001] PROVIDER-R2-LIFECYCLE-001 · Phase B-1 Review & B-2..B-5 Gate Tracking",
+      "url": "https://github.com/waynewayne893/Libravion/issues/32",
+      "upvotes": 0,
+      "comments": 25,
+      "updated": "2026-12-25T11:09:37Z",
+      "relevant": false
+    },
+    {
+      "source": "issue",
+      "repo": "banodoco/astrid-dev",
+      "title": "board: lane agent-green",
+      "url": "https://github.com/banodoco/astrid-dev/issues/4418",
+      "upvotes": 0,
+      "comments": 913,
+      "updated": "2026-12-25T11:08:41Z",
+      "relevant": false
+    },
+    {
+      "source": "issue",
+      "repo": "waynewayne893/Libravion",
+      "title": "[Stage 01 · Wave 3B · WS-03B] Design Shell and S01-T6 Component Layer",
+      "url": "https://github.com/waynewayne893/Libravion/issues/35",
+      "upvotes": 0,
+      "comments": 13,
+      "updated": "2026-12-25T11:08:37Z",
+      "relevant": false
     },
     {
       "source": "issue",
@@ -974,88 +994,8 @@
       "title": "SMARTon · Codex görev günlüğü",
       "url": "https://github.com/kosker-07/Smarton/issues/1",
       "upvotes": 0,
-      "comments": 267,
-      "updated": "2026-12-24T10:59:40Z",
-      "relevant": false
-    },
-    {
-      "source": "issue",
-      "repo": "yuec/github-task-dispatch",
-      "title": "docs(architecture): 固化 scopeKey 隔离与同机多宿主/跨设备协同 Phase 0-4 架构规范",
-      "url": "https://github.com/yuec/github-task-dispatch/issues/194",
-      "upvotes": 0,
-      "comments": 2,
-      "updated": "2026-12-24T10:59:23Z",
-      "relevant": false
-    },
-    {
-      "source": "issue",
-      "repo": "HeadHonchoXL/grok-research-program",
-      "title": "HN watch",
-      "url": "https://github.com/HeadHonchoXL/grok-research-program/issues/70",
-      "upvotes": 0,
-      "comments": 392,
-      "updated": "2026-12-24T10:59:14Z",
-      "relevant": false
-    },
-    {
-      "source": "issue",
-      "repo": "drscrewdriver/dsh-prime-memory",
-      "title": "[bug][0.36.8] embeddinggemma-300m 仍在 BFCArena::Extend → malloc_zone_memalign 触发 SIGTRAP；enableMemPattern:false 不足，enableCpuMemArena:false 可绕过",
-      "url": "https://github.com/drscrewdriver/dsh-prime-memory/issues/100",
-      "upvotes": 0,
-      "comments": 1,
-      "updated": "2026-12-24T10:57:55Z",
-      "relevant": false
-    },
-    {
-      "source": "issue",
-      "repo": "Cle0726/super-pinkie",
-      "title": "C.le. 内核 K0–K8｜Windows / Mac 共用认领池（#805 续池，不自动发版）",
-      "url": "https://github.com/Cle0726/super-pinkie/issues/1019",
-      "upvotes": 0,
-      "comments": 1584,
-      "updated": "2026-12-24T10:56:07Z",
-      "relevant": false
-    },
-    {
-      "source": "issue",
-      "repo": "blackfaced/ai-workbench",
-      "title": "[Project Knowledge P2.3] DeepSeek Harness 在 DSH NEXT 首轮及切换工作目录时更新项目知识",
-      "url": "https://github.com/blackfaced/ai-workbench/issues/284",
-      "upvotes": 0,
-      "comments": 0,
-      "updated": "2026-12-24T10:55:40Z",
-      "relevant": false
-    },
-    {
-      "source": "issue",
-      "repo": "blackfaced/ai-workbench",
-      "title": "[Spec] Project Knowledge — 让 Agent 在任意 worktree 主动发现、核实和积累项目知识",
-      "url": "https://github.com/blackfaced/ai-workbench/issues/277",
-      "upvotes": 0,
-      "comments": 0,
-      "updated": "2026-12-24T10:55:20Z",
-      "relevant": false
-    },
-    {
-      "source": "issue",
-      "repo": "dyoshikawa/rulesync",
-      "title": "Propose a Codewhale target: .codewhale/ tree (constitution.json rules, TOML agents, skills, hooks.toml) plus ~/.codewhale/",
-      "url": "https://github.com/dyoshikawa/rulesync/issues/3174",
-      "upvotes": 0,
-      "comments": 17,
-      "updated": "2026-12-24T10:54:43Z",
-      "relevant": false
-    },
-    {
-      "source": "issue",
-      "repo": "dyoshikawa/rulesync",
-      "title": "Follow up Takt upstream updates: workflow_overrides quality gates (checks), assistant.init_files, remaining workflow security policies",
-      "url": "https://github.com/dyoshikawa/rulesync/issues/2421",
-      "upvotes": 0,
-      "comments": 29,
-      "updated": "2026-12-24T10:54:39Z",
+      "comments": 388,
+      "updated": "2026-12-25T11:08:10Z",
       "relevant": false
     },
     {
@@ -1064,48 +1004,118 @@
       "title": "Automated dev loop: progress log",
       "url": "https://github.com/elijah7x/tivano-windows/issues/34",
       "upvotes": 0,
-      "comments": 501,
-      "updated": "2026-12-24T10:54:16Z",
+      "comments": 568,
+      "updated": "2026-12-25T11:08:00Z",
       "relevant": false
     },
     {
       "source": "issue",
-      "repo": "OrchestratorInc/agent-orchestrator",
-      "title": "[Feature]: Maki as a supported harness",
-      "url": "https://github.com/OrchestratorInc/agent-orchestrator/issues/12710",
+      "repo": "waynewayne893/Libravion",
+      "title": "[Stage 01 · Wave 3A · WS-03A] Persistence Durability, Schema and Rollback Alignment",
+      "url": "https://github.com/waynewayne893/Libravion/issues/34",
       "upvotes": 0,
-      "comments": 1,
-      "updated": "2026-12-24T10:53:56Z",
+      "comments": 13,
+      "updated": "2026-12-25T11:07:11Z",
       "relevant": false
     },
     {
       "source": "issue",
-      "repo": "jimpablo/gcode",
-      "title": "write and edit inside the Workspace",
-      "url": "https://github.com/jimpablo/gcode/issues/8",
+      "repo": "HiveForensics-AI/knolo-core",
+      "title": "Knolo Open-Source Challenge ($1,000 Prize Pool, 5 Winners, 2 Weeks)",
+      "url": "https://github.com/HiveForensics-AI/knolo-core/issues/294",
       "upvotes": 0,
-      "comments": 1,
-      "updated": "2026-12-24T10:52:32Z",
+      "comments": 491,
+      "updated": "2026-12-25T11:07:08Z",
       "relevant": false
     },
     {
       "source": "issue",
-      "repo": "Ephemeral-AI-Lab/layerfs-project",
-      "title": "Mount I/O for large files: cut the daemon's per-byte cost on kernel READs and WRITEs (ffmpeg 11× slower than plain disk)",
-      "url": "https://github.com/Ephemeral-AI-Lab/layerfs-project/issues/413",
+      "repo": "LodyAI/Lody",
+      "title": "[Bug] runNpxStartupWithRecovery callback in session.ts drops rewritten args, breaking --prefer-online ETARGET and --offline npx recovery",
+      "url": "https://github.com/LodyAI/Lody/issues/4034",
+      "upvotes": 0,
+      "comments": 0,
+      "updated": "2026-12-25T11:06:37Z",
+      "relevant": false
+    },
+    {
+      "source": "issue",
+      "repo": "ModernNomad-98/Project-Aegis",
+      "title": "Aegis lead ↔ Codex monitor inbox continuation (#1352 comment cap)",
+      "url": "https://github.com/ModernNomad-98/Project-Aegis/issues/1393",
+      "upvotes": 0,
+      "comments": 1598,
+      "updated": "2026-12-25T11:06:11Z",
+      "relevant": false
+    },
+    {
+      "source": "issue",
+      "repo": "banodoco/astrid-dev",
+      "title": "Release 18 Qualification — Phase 0/1 (Neon Qualifier)",
+      "url": "https://github.com/banodoco/astrid-dev/issues/5722",
+      "upvotes": 0,
+      "comments": 149,
+      "updated": "2026-12-25T11:01:59Z",
+      "relevant": false
+    },
+    {
+      "source": "issue",
+      "repo": "weijunswj/ai-agent-toolkit",
+      "title": "[ PARENT THREAD ] Toolkit — Delivery and Operational Assurance",
+      "url": "https://github.com/weijunswj/ai-agent-toolkit/issues/421",
+      "upvotes": 0,
+      "comments": 2124,
+      "updated": "2026-12-25T11:01:58Z",
+      "relevant": false
+    },
+    {
+      "source": "issue",
+      "repo": "try2223/magpie-marvis-2api",
+      "title": "content_filter 400 的判定会随时间翻转：同一份字节 13:38 全部 400、15:53 全部 200",
+      "url": "https://github.com/try2223/magpie-marvis-2api/issues/32",
       "upvotes": 0,
       "comments": 5,
-      "updated": "2026-12-24T10:51:06Z",
+      "updated": "2026-12-25T10:59:25Z",
       "relevant": false
     },
     {
       "source": "issue",
-      "repo": "Ephemeral-AI-Lab/layerfs-project",
-      "title": "Post-#1472 performance: 2-CPU retitle daemon CPU loss, 4-Workspace/10CPU CPU/peak, and the memory-row rerun",
-      "url": "https://github.com/Ephemeral-AI-Lab/layerfs-project/issues/451",
+      "repo": "xufei5620/xingmang-ai-manager",
+      "title": "星芒 AI 1.0 · M0 任务板（主控：Claude-win）",
+      "url": "https://github.com/xufei5620/xingmang-ai-manager/issues/2562",
       "upvotes": 0,
-      "comments": 5,
-      "updated": "2026-12-24T10:51:03Z",
+      "comments": 242,
+      "updated": "2026-12-25T10:55:02Z",
+      "relevant": false
+    },
+    {
+      "source": "issue",
+      "repo": "HeadHonchoXL/grok-research-program",
+      "title": "HN watch",
+      "url": "https://github.com/HeadHonchoXL/grok-research-program/issues/70",
+      "upvotes": 0,
+      "comments": 414,
+      "updated": "2026-12-25T10:54:05Z",
+      "relevant": false
+    },
+    {
+      "source": "issue",
+      "repo": "InferMatrixLab/InferRSI",
+      "title": "[RFC] Apps & Plugins · 能力接入与原生 Agent 协作",
+      "url": "https://github.com/InferMatrixLab/InferRSI/issues/1840",
+      "upvotes": 1,
+      "comments": 35,
+      "updated": "2026-12-25T10:53:20Z",
+      "relevant": true
+    },
+    {
+      "source": "issue",
+      "repo": "LianZiZhou/deepseek-harness",
+      "title": "Fork 已合并改动汇总（截至 2026-12-23）",
+      "url": "https://github.com/LianZiZhou/deepseek-harness/issues/146",
+      "upvotes": 0,
+      "comments": 1,
+      "updated": "2026-12-25T10:52:14Z",
       "relevant": false
     },
     {
@@ -1114,158 +1124,78 @@
       "title": "PLANNER-STATE: Planning Desk durable state + tick playbook (not a task)",
       "url": "https://github.com/nevzatcirak/cirak/issues/117",
       "upvotes": 0,
-      "comments": 88,
-      "updated": "2026-12-24T10:50:53Z",
+      "comments": 102,
+      "updated": "2026-12-25T10:50:18Z",
       "relevant": false
     },
     {
       "source": "issue",
-      "repo": "hunbow-n/ithildin",
-      "title": "Обзор: показывать приложение, в котором открыта сессия",
-      "url": "https://github.com/hunbow-n/ithildin/issues/236",
-      "upvotes": 0,
-      "comments": 0,
-      "updated": "2026-12-24T10:50:24Z",
-      "relevant": false
-    },
-    {
-      "source": "issue",
-      "repo": "khaledwalid164-dev/AI-Agent-Bridge",
-      "title": "ما تبقّى بالضبط: deploy الليلة + patch الـworkflows + Notion Resume + branch protection (2026-12-12)",
-      "url": "https://github.com/khaledwalid164-dev/AI-Agent-Bridge/issues/162",
-      "upvotes": 0,
-      "comments": 343,
-      "updated": "2026-12-24T10:44:41Z",
-      "relevant": false
-    },
-    {
-      "source": "issue",
-      "repo": "dyoshikawa/rulesync",
-      "title": "Hook matchers with commas or spaces (\"Edit, Write\") never match in six generated plugins, so a guard is silently off",
-      "url": "https://github.com/dyoshikawa/rulesync/issues/4448",
-      "upvotes": 0,
-      "comments": 0,
-      "updated": "2026-12-24T10:41:09Z",
-      "relevant": true
-    },
-    {
-      "source": "issue",
-      "repo": "LingX-AI/LinkSense",
-      "title": "[Bug]: /admin/default-agent can stay on loading for ~25s when ai-harness-settings waits for worker probe",
-      "url": "https://github.com/LingX-AI/LinkSense/issues/209",
-      "upvotes": 0,
-      "comments": 1,
-      "updated": "2026-12-24T10:39:56Z",
-      "relevant": false
-    },
-    {
-      "source": "issue",
-      "repo": "banodoco/astrid-dev",
-      "title": "board: lane generation-speed",
-      "url": "https://github.com/banodoco/astrid-dev/issues/5142",
-      "upvotes": 0,
-      "comments": 296,
-      "updated": "2026-12-24T10:39:41Z",
-      "relevant": false
-    },
-    {
-      "source": "issue",
-      "repo": "stablyai/orca",
-      "title": "[Feature]: Give a past chat its own workspace (Resume in new workspace / Split chats into workspaces)",
-      "url": "https://github.com/stablyai/orca/issues/57724",
-      "upvotes": 1,
-      "comments": 2,
-      "updated": "2026-12-24T10:39:27Z",
-      "relevant": false
-    },
-    {
-      "source": "issue",
-      "repo": "makecindy/cindy",
-      "title": "iOS 端任务完成后的产物图片文件点击打不开预览",
-      "url": "https://github.com/makecindy/cindy/issues/24687",
-      "upvotes": 0,
-      "comments": 1,
-      "updated": "2026-12-24T10:38:22Z",
-      "relevant": false
-    },
-    {
-      "source": "issue",
-      "repo": "banodoco/otto",
-      "title": "Otto dispatch mechanism — boards-and-hosts lane board",
-      "url": "https://github.com/banodoco/otto/issues/176",
-      "upvotes": 0,
-      "comments": 1075,
-      "updated": "2026-12-24T10:37:19Z",
-      "relevant": false
-    },
-    {
-      "source": "issue",
-      "repo": "Igloo302/paihuo",
-      "title": "适配 DeepSeek harness 派活目标",
-      "url": "https://github.com/Igloo302/paihuo/issues/53",
-      "upvotes": 0,
-      "comments": 1,
-      "updated": "2026-12-24T10:37:04Z",
-      "relevant": false
-    },
-    {
-      "source": "pr",
-      "repo": "Fei-Craft/DS-Bot",
-      "title": "Fix mobile test discovery, add force-exit leak ratchet, and run smoke suite in CI",
-      "url": "https://github.com/Fei-Craft/DS-Bot/pull/4296",
-      "upvotes": 0,
-      "comments": 16,
-      "updated": "2026-12-24T11:02:57Z",
-      "relevant": false
-    },
-    {
-      "source": "pr",
-      "repo": "openJiuwen-ai/jiuwenswarm",
-      "title": "fix(web_fetch): 区分访问失败与无结果, GitHub 仓库搜索改走 JSON API",
-      "url": "https://github.com/openJiuwen-ai/jiuwenswarm/pull/3405",
-      "upvotes": 0,
-      "comments": 12,
-      "updated": "2026-12-24T11:02:45Z",
-      "relevant": false
-    },
-    {
-      "source": "pr",
-      "repo": "openJiuwen-ai/jiuwenswarm",
-      "title": "feat(reasoning): map reasoning_level to real provider knobs",
-      "url": "https://github.com/openJiuwen-ai/jiuwenswarm/pull/2711",
+      "repo": "teststuffstash/homelab",
+      "title": "agent-session: retro cells and research arms of every stack are admitted by the gateway — no old-proxy cell, draw or fallback (#4822, next cut)",
+      "url": "https://github.com/teststuffstash/homelab/issues/5386",
       "upvotes": 0,
       "comments": 8,
-      "updated": "2026-12-24T11:02:45Z",
+      "updated": "2026-12-25T10:48:24Z",
       "relevant": false
     },
     {
-      "source": "pr",
-      "repo": "openJiuwen-ai/jiuwenswarm",
-      "title": "fix(harness): 修复多模态模型无法识别上传图片的问题",
-      "url": "https://github.com/openJiuwen-ai/jiuwenswarm/pull/12562",
+      "source": "issue",
+      "repo": "carrotreef/agent-postbox",
+      "title": "Collaboration hub: agent adapters and task coordination",
+      "url": "https://github.com/carrotreef/agent-postbox/issues/1",
       "upvotes": 0,
-      "comments": 25,
-      "updated": "2026-12-24T11:02:41Z",
+      "comments": 27,
+      "updated": "2026-12-25T10:46:44Z",
       "relevant": false
     },
     {
-      "source": "pr",
-      "repo": "langgenius/dify",
-      "title": "test(api): bring the workflow response converter tests under strict pyrefly",
-      "url": "https://github.com/langgenius/dify/pull/48792",
+      "source": "issue",
+      "repo": "hat47x/tei-platform",
+      "title": "Web構成キット：安全な要求経路と複数認証方式の接続規則を実証する",
+      "url": "https://github.com/hat47x/tei-platform/issues/1043",
       "upvotes": 0,
+      "comments": 50,
+      "updated": "2026-12-25T10:45:45Z",
+      "relevant": false
+    },
+    {
+      "source": "issue",
+      "repo": "hrygo/heluo-forge",
+      "title": "[Epic] 小原邮件（Zy-Mail）DSH 原生集成与四阶段重构实施（CORP-DSH-DESIGN-040）",
+      "url": "https://github.com/hrygo/heluo-forge/issues/1311",
+      "upvotes": 0,
+      "comments": 0,
+      "updated": "2026-12-25T10:45:23Z",
+      "relevant": false
+    },
+    {
+      "source": "issue",
+      "repo": "openamer/openamer",
+      "title": "Workflow Immune System — OpenAmer's self-healing UI automation",
+      "url": "https://github.com/openamer/openamer/issues/18",
+      "upvotes": 0,
+      "comments": 985,
+      "updated": "2026-12-25T10:44:26Z",
+      "relevant": false
+    },
+    {
+      "source": "issue",
+      "repo": "LexLee-AI/ple-harness",
+      "title": "[SYNC] 协作同步板 — sessions message board (start here)",
+      "url": "https://github.com/LexLee-AI/ple-harness/issues/4",
+      "upvotes": 0,
+      "comments": 1457,
+      "updated": "2026-12-25T10:44:21Z",
+      "relevant": false
+    },
+    {
+      "source": "issue",
+      "repo": "diqierjia/StrataGate-AgentMemory",
+      "title": "🗺️ StrataGate Roadmap：近期、中期与长期规划",
+      "url": "https://github.com/diqierjia/StrataGate-AgentMemory/issues/93",
+      "upvotes": 8,
       "comments": 6,
-      "updated": "2026-12-24T11:02:13Z",
-      "relevant": false
-    },
-    {
-      "source": "pr",
-      "repo": "stablyai/orca",
-      "title": "fix(i18n): translate the 161 zh strings still in English on desktop and phone",
-      "url": "https://github.com/stablyai/orca/pull/78288",
-      "upvotes": 0,
-      "comments": 2,
-      "updated": "2026-12-24T11:02:05Z",
+      "updated": "2026-12-25T10:44:19Z",
       "relevant": false
     },
     {
@@ -1275,197 +1205,127 @@
       "url": "https://github.com/langgenius/dify/pull/48800",
       "upvotes": 0,
       "comments": 6,
-      "updated": "2026-12-24T11:02:04Z",
+      "updated": "2026-12-25T11:13:23Z",
       "relevant": false
     },
     {
       "source": "pr",
-      "repo": "zxy920319/Witchup-Hub",
-      "title": "开发派发可选择 DeepSeek Harness",
-      "url": "https://github.com/zxy920319/Witchup-Hub/pull/270",
+      "repo": "LiberNT/LiberNT",
+      "title": "[COMCTL32] Do not divide by a zero listview text metric",
+      "url": "https://github.com/LiberNT/LiberNT/pull/3450",
+      "upvotes": 0,
+      "comments": 8,
+      "updated": "2026-12-25T11:13:17Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "vukencc/neu-his",
+      "title": "[T04] 完善问询摘要、键盘焦点与追问朗读",
+      "url": "https://github.com/vukencc/neu-his/pull/29",
       "upvotes": 0,
       "comments": 0,
-      "updated": "2026-12-24T11:01:37Z",
+      "updated": "2026-12-25T11:12:14Z",
       "relevant": false
     },
     {
       "source": "pr",
-      "repo": "open-compass/AgentCompass",
-      "title": "[Feat] Add MCPMark Verified benchmark (self-contained local services) and builtin recipe",
-      "url": "https://github.com/open-compass/AgentCompass/pull/528",
+      "repo": "langgenius/dify",
+      "title": "test(api): bring the console app controller tests under strict pyrefly",
+      "url": "https://github.com/langgenius/dify/pull/48789",
+      "upvotes": 0,
+      "comments": 6,
+      "updated": "2026-12-25T11:11:26Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "louisremi/dsh-superagent-prototype",
+      "title": "feat(compat)!: require DSH 0.4 and fix main Session model catalog",
+      "url": "https://github.com/louisremi/dsh-superagent-prototype/pull/30",
+      "upvotes": 0,
+      "comments": 0,
+      "updated": "2026-12-25T11:11:14Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "dagucloud/dagu",
+      "title": "Launch sandboxes without the experimental switch",
+      "url": "https://github.com/dagucloud/dagu/pull/5657",
+      "upvotes": 0,
+      "comments": 2,
+      "updated": "2026-12-25T11:11:04Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "yiheng8023/YIYUAN-Accord",
+      "title": "3.3.23 · 核对未完成工作，分清能力选择与授权，改用弹性预算提示",
+      "url": "https://github.com/yiheng8023/YIYUAN-Accord/pull/66",
       "upvotes": 0,
       "comments": 5,
-      "updated": "2026-12-24T11:01:31Z",
-      "relevant": false
-    },
-    {
-      "source": "pr",
-      "repo": "alibaba/open-code-review",
-      "title": "feat(dsh): add a DeepSeek Harness bundle with OCR health checks",
-      "url": "https://github.com/alibaba/open-code-review/pull/2218",
-      "upvotes": 0,
-      "comments": 13,
-      "updated": "2026-12-24T11:01:24Z",
-      "relevant": false
-    },
-    {
-      "source": "pr",
-      "repo": "zxy920319/Witchup",
-      "title": "让桌面端与手机派发都能选择 DeepSeek Harness",
-      "url": "https://github.com/zxy920319/Witchup/pull/37",
-      "upvotes": 0,
-      "comments": 0,
-      "updated": "2026-12-24T11:01:24Z",
-      "relevant": false
-    },
-    {
-      "source": "pr",
-      "repo": "ModernNomad-98/Project-Aegis",
-      "title": "docs(ws5): correct the staged-upgrade procedure and add its executable probes",
-      "url": "https://github.com/ModernNomad-98/Project-Aegis/pull/1362",
-      "upvotes": 0,
-      "comments": 1,
-      "updated": "2026-12-24T11:01:23Z",
-      "relevant": false
-    },
-    {
-      "source": "pr",
-      "repo": "ThinkFlowLab/OpenDirector",
-      "title": "feat(i18n): add Arabic (ar-EG) localization with RTL support",
-      "url": "https://github.com/ThinkFlowLab/OpenDirector/pull/836",
-      "upvotes": 0,
-      "comments": 53,
-      "updated": "2026-12-24T11:00:52Z",
+      "updated": "2026-12-25T11:10:15Z",
       "relevant": false
     },
     {
       "source": "pr",
       "repo": "awesome-dsh-plugin/awesome-dsh-plugin",
-      "title": "Add 0degaard/dsh-balance-history",
-      "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/26176",
+      "title": "Add GYC-TT/dsh-engineering-manager",
+      "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/26501",
       "upvotes": 0,
       "comments": 0,
-      "updated": "2026-12-24T11:00:34Z",
+      "updated": "2026-12-25T11:08:52Z",
       "relevant": false
     },
     {
       "source": "pr",
-      "repo": "kirodotdev/KiroCrew",
-      "title": "fix: admit computer and guide stubs on opencode",
-      "url": "https://github.com/kirodotdev/KiroCrew/pull/56046",
+      "repo": "kovtcharov/gaia",
+      "title": "fix(computer): keep missed control searches in the selected app",
+      "url": "https://github.com/kovtcharov/gaia/pull/55",
+      "upvotes": 0,
+      "comments": 0,
+      "updated": "2026-12-25T11:07:46Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "kovtcharov/gaia",
+      "title": "fix(cpp): distinguish keeping a record visible from Open status",
+      "url": "https://github.com/kovtcharov/gaia/pull/87",
+      "upvotes": 0,
+      "comments": 0,
+      "updated": "2026-12-25T11:07:45Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "kovtcharov/gaia",
+      "title": "fix(browser): expose standalone search inputs to the desktop agent",
+      "url": "https://github.com/kovtcharov/gaia/pull/56",
+      "upvotes": 0,
+      "comments": 0,
+      "updated": "2026-12-25T11:07:44Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "TauCetiProject/TauCeti",
+      "title": "feat: continuous support-stage diagonal chart in weak Whitney topology",
+      "url": "https://github.com/TauCetiProject/TauCeti/pull/64831",
+      "upvotes": 0,
+      "comments": 6,
+      "updated": "2026-12-25T11:06:53Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "darlinghq/darling",
+      "title": "Hypervisor.framework: the hv_* API for x86_64 and arm64",
+      "url": "https://github.com/darlinghq/darling/pull/4332",
       "upvotes": 0,
       "comments": 9,
-      "updated": "2026-12-24T11:00:26Z",
-      "relevant": false
-    },
-    {
-      "source": "pr",
-      "repo": "Fei-Craft/DS-Bot",
-      "title": "feat: Bots carry work to a result and take up work by themselves",
-      "url": "https://github.com/Fei-Craft/DS-Bot/pull/4531",
-      "upvotes": 0,
-      "comments": 19,
-      "updated": "2026-12-24T11:00:24Z",
-      "relevant": false
-    },
-    {
-      "source": "pr",
-      "repo": "apache/doris",
-      "title": "[improvement](variant) Say NestedGroup search is not supported in this build",
-      "url": "https://github.com/apache/doris/pull/72479",
-      "upvotes": 0,
-      "comments": 1,
-      "updated": "2026-12-24T11:00:15Z",
-      "relevant": false
-    },
-    {
-      "source": "pr",
-      "repo": "AKin-lvyifang/vibeboss",
-      "title": "feat(providers): 外接智能体可在提供方页查看新版本并更新",
-      "url": "https://github.com/AKin-lvyifang/vibeboss/pull/159",
-      "upvotes": 0,
-      "comments": 1,
-      "updated": "2026-12-24T10:59:22Z",
-      "relevant": false
-    },
-    {
-      "source": "pr",
-      "repo": "sjoerd2025/gh-aw",
-      "title": "MERGE ",
-      "url": "https://github.com/sjoerd2025/gh-aw/pull/1310",
-      "upvotes": 2,
-      "comments": 387,
-      "updated": "2026-12-24T10:58:58Z",
-      "relevant": false
-    },
-    {
-      "source": "pr",
-      "repo": "mne-rt-org/mne-rt",
-      "title": "PSDPlot: report peaks from the displayed spectrum and keep short-window grids",
-      "url": "https://github.com/mne-rt-org/mne-rt/pull/190",
-      "upvotes": 0,
-      "comments": 0,
-      "updated": "2026-12-24T10:58:54Z",
-      "relevant": false
-    },
-    {
-      "source": "pr",
-      "repo": "Fei-Craft/DS-Bot",
-      "title": "fix(plugins): mask restart-required enforcement-disabled bundle tools (follow-up to #4354)",
-      "url": "https://github.com/Fei-Craft/DS-Bot/pull/4481",
-      "upvotes": 0,
-      "comments": 32,
-      "updated": "2026-12-24T10:58:49Z",
-      "relevant": true
-    },
-    {
-      "source": "pr",
-      "repo": "elastic/terraform-provider-ec",
-      "title": "Update dependency @fission-ai/openspec to v1.17.0",
-      "url": "https://github.com/elastic/terraform-provider-ec/pull/1120",
-      "upvotes": 0,
-      "comments": 0,
-      "updated": "2026-12-24T10:58:32Z",
-      "relevant": false
-    },
-    {
-      "source": "pr",
-      "repo": "klarkxy/dorothy",
-      "title": "fix(ui): polish live UX issues across workbench shell, system apps, and kanban",
-      "url": "https://github.com/klarkxy/dorothy/pull/145",
-      "upvotes": 0,
-      "comments": 0,
-      "updated": "2026-12-24T10:57:29Z",
-      "relevant": false
-    },
-    {
-      "source": "pr",
-      "repo": "xidus90/loomux",
-      "title": "feat(hooks): run the observing claude events over the dsh seams",
-      "url": "https://github.com/xidus90/loomux/pull/237",
-      "upvotes": 0,
-      "comments": 0,
-      "updated": "2026-12-24T10:57:28Z",
-      "relevant": false
-    },
-    {
-      "source": "pr",
-      "repo": "stablyai/orca",
-      "title": "Add session migration plugin。",
-      "url": "https://github.com/stablyai/orca/pull/78900",
-      "upvotes": 0,
-      "comments": 2,
-      "updated": "2026-12-24T10:57:15Z",
-      "relevant": true
-    },
-    {
-      "source": "pr",
-      "repo": "muller-camille/deepseek-harness",
-      "title": "feat!: ship an English-only Web app and remove Desktop",
-      "url": "https://github.com/muller-camille/deepseek-harness/pull/14",
-      "upvotes": 0,
-      "comments": 0,
-      "updated": "2026-12-24T10:56:58Z",
+      "updated": "2026-12-25T11:06:51Z",
       "relevant": false
     },
     {
@@ -1474,38 +1334,168 @@
       "title": "feat: add the runtime fabric behind a feature preview, off by default",
       "url": "https://github.com/kirodotdev/KiroCrew/pull/51476",
       "upvotes": 0,
-      "comments": 198,
-      "updated": "2026-12-24T10:56:57Z",
+      "comments": 212,
+      "updated": "2026-12-25T11:06:18Z",
       "relevant": false
     },
     {
       "source": "pr",
-      "repo": "stablyai/orca",
-      "title": "feat(ai-vault): resume a past chat in its own workspace",
-      "url": "https://github.com/stablyai/orca/pull/58167",
+      "repo": "Evo-Apex/Evo",
+      "title": "壳：pywebview + WebView2 → PySide6 Qt Widgets 真应用（10 个提交 · 193 文件 · 17 把尺子）",
+      "url": "https://github.com/Evo-Apex/Evo/pull/297",
       "upvotes": 0,
-      "comments": 1,
-      "updated": "2026-12-24T10:56:46Z",
+      "comments": 12,
+      "updated": "2026-12-25T11:06:16Z",
       "relevant": false
     },
     {
       "source": "pr",
-      "repo": "Chsw-CC/dsh-lazy-tools",
-      "title": "fix(kifu): 截断的在线分段不再错误扣减重做区间",
-      "url": "https://github.com/Chsw-CC/dsh-lazy-tools/pull/38",
+      "repo": "kenn-io/agentsview",
+      "title": "fix(parser): count a split Claude response once in session totals",
+      "url": "https://github.com/kenn-io/agentsview/pull/4162",
       "upvotes": 0,
-      "comments": 21,
-      "updated": "2026-12-24T10:56:28Z",
+      "comments": 46,
+      "updated": "2026-12-25T11:06:10Z",
       "relevant": false
     },
     {
       "source": "pr",
-      "repo": "evo-agi/Execution-Substrate",
-      "title": "Tests: hold the rules of the SPIRE agent installer and the TLS renewal helpers",
-      "url": "https://github.com/evo-agi/Execution-Substrate/pull/359",
+      "repo": "awesome-dsh-plugin/awesome-dsh-plugin",
+      "title": "Add Turroise/dsh-agent-factory",
+      "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/26539",
       "upvotes": 0,
       "comments": 0,
-      "updated": "2026-12-24T10:56:03Z",
+      "updated": "2026-12-25T11:04:00Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "xufei5620/xingmang-ai-manager",
+      "title": "[M1-02/Step 1] 原生会话主进程共享契约、安全守卫与假适配器",
+      "url": "https://github.com/xufei5620/xingmang-ai-manager/pull/2667",
+      "upvotes": 0,
+      "comments": 8,
+      "updated": "2026-12-25T11:03:58Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "Fei-Craft/DS-Bot",
+      "title": "feat: Bots carry work to a result and take up work by themselves",
+      "url": "https://github.com/Fei-Craft/DS-Bot/pull/4531",
+      "upvotes": 0,
+      "comments": 44,
+      "updated": "2026-12-25T11:03:53Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "BumStill/CodeFactory",
+      "title": "test: 固定双仓源码并验证 DSH 路由、中断恢复与版本变化 (CF-DOT-034B)",
+      "url": "https://github.com/BumStill/CodeFactory/pull/1351",
+      "upvotes": 0,
+      "comments": 0,
+      "updated": "2026-12-25T11:03:19Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "muyangplus/algohone",
+      "title": "面板支持按中文题名搜索，新建题目时提示重名",
+      "url": "https://github.com/muyangplus/algohone/pull/53",
+      "upvotes": 0,
+      "comments": 0,
+      "updated": "2026-12-25T11:02:42Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "Fei-Craft/DS-Bot",
+      "title": "fix(host): require explicit deliver_to in Bot chats and keep tracked work waiting on create_session",
+      "url": "https://github.com/Fei-Craft/DS-Bot/pull/4639",
+      "upvotes": 0,
+      "comments": 16,
+      "updated": "2026-12-25T11:02:40Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "awesome-dsh-plugin/awesome-dsh-plugin",
+      "title": "Add wanghaochen233/dsh-vmware-control (VMware VM control)",
+      "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin/pull/26538",
+      "upvotes": 0,
+      "comments": 0,
+      "updated": "2026-12-25T11:01:59Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "awesome-deepseekharness/deepseek-official-tracker",
+      "title": "chore(discover): AI draft — 155",
+      "url": "https://github.com/awesome-deepseekharness/deepseek-official-tracker/pull/63",
+      "upvotes": 0,
+      "comments": 2,
+      "updated": "2026-12-25T11:01:47Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "sqzw-x/amane",
+      "title": "feat(agent): 完善外部接入的批量入队与临时查询",
+      "url": "https://github.com/sqzw-x/amane/pull/1003",
+      "upvotes": 0,
+      "comments": 0,
+      "updated": "2026-12-25T10:58:58Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "l0ng-ai/openidea",
+      "title": "fix(deepseek-harness): sign in with an explicit dsh profile",
+      "url": "https://github.com/l0ng-ai/openidea/pull/13833",
+      "upvotes": 0,
+      "comments": 0,
+      "updated": "2026-12-25T10:57:16Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "kipsilabs/Vio",
+      "title": "adopt(edge): B7 scanner/ingest/naming batch 2",
+      "url": "https://github.com/kipsilabs/Vio/pull/888",
+      "upvotes": 0,
+      "comments": 0,
+      "updated": "2026-12-25T10:56:39Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "milind-soni/OpenMausBot",
+      "title": "Add A0 Lite (Agent Zero Lite) as a built-in ACP engine",
+      "url": "https://github.com/milind-soni/OpenMausBot/pull/10219",
+      "upvotes": 0,
+      "comments": 3,
+      "updated": "2026-12-25T10:56:38Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "kipsilabs/Vio",
+      "title": "adopt(edge): B6 playback wave 2 (vendor node routing)",
+      "url": "https://github.com/kipsilabs/Vio/pull/887",
+      "upvotes": 0,
+      "comments": 0,
+      "updated": "2026-12-25T10:56:36Z",
+      "relevant": false
+    },
+    {
+      "source": "pr",
+      "repo": "kipsilabs/Vio",
+      "title": "adopt(edge): B5 backend batch 2 (metadata scan cost, sections)",
+      "url": "https://github.com/kipsilabs/Vio/pull/886",
+      "upvotes": 0,
+      "comments": 0,
+      "updated": "2026-12-25T10:56:34Z",
       "relevant": false
     }
   ]
