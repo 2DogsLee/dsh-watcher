@@ -1,6 +1,6 @@
 # DSH 插件 API 面比对：`dsh-v0.4.0-alpha.3` → `dsh-v0.4.0-rc.1`
 
-> 生成于 2026-12-28T11:16:29.3957101Z · 工具 dsh-api-watch v1（启发式， breaking 结论建议复核 diff）
+> 生成于 2026-12-28T16:04:45.2555549Z · 工具 dsh-api-watch v1（启发式， breaking 结论建议复核 diff）
 
 | 级别 | 数量 |
 |---|---|
