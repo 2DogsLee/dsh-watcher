@@ -1,6 +1,6 @@
 # DSH 升级预告：dsh-v0.4.0-alpha.3 → dsh-v0.4.0-rc.1
 
-生成时间：2026-12-29T01:49:25.707Z
+生成时间：2026-12-29T10:54:14.908Z
 
 - 报告：`archive/0.4.0-alpha.3_to_0.4.0-rc.1/report.json`
 - registry: 2 个插件
@@ -9,7 +9,7 @@
 
 registry 视角未命中任何改动。仍需按下方"升级演练"跑一遍运行时体检——静态报告看不到挂载链路问题。
 
-报告总计数：breaking=0，info=0，warning=0，relevant=0
+报告总计数：relevant=0，breaking=0，info=0，warning=0
 
 ## 升级演练（静态报告覆盖不到的部分）
 
