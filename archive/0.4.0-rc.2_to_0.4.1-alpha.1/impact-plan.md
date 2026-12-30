@@ -1,6 +1,6 @@
 # DSH 升级预告：dsh-v0.4.0-rc.2 → dsh-v0.4.1-alpha.1
 
-生成时间：2026-12-30T05:43:03.848Z
+生成时间：2026-12-30T10:46:44.803Z
 
 - 报告：`archive/0.4.0-rc.2_to_0.4.1-alpha.1/report.json`
 - registry: 2 个插件
@@ -9,7 +9,7 @@
 
 没有必须处理的 breaking；有 29 条相关条目待复核。
 
-报告总计数：relevant=4，breaking=107，info=130，warning=88
+报告总计数：warning=88，info=130，relevant=4，breaking=107
 
 ## 符号级 / 待复核（用 scan-plugin.ps1 扫源码确认）
 
