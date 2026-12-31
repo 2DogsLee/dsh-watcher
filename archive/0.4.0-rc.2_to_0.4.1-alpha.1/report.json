@@ -3,7 +3,7 @@
   "repo": "_dsh",
   "from": "dsh-v0.4.0-rc.2",
   "to": "dsh-v0.4.1-alpha.1",
-  "generated": "2026-12-30T23:41:04.0056142Z",
+  "generated": "2026-12-31T05:54:23.7032616Z",
   "counts": {
     "warning": 88,
     "breaking": 107,
