@@ -1,0 +1,2498 @@
+[
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/account/deepseek-account",
+    "detail": "签名变化: Attempt\n    旧: interface Attempt { locale: 'en_US' | 'zh_CN' clientHeaders: Record<string, string> view: SignInAttemptView controller: AbortController done: Promise<void> running: Promise<void> origin: string loginSource: 'web' | 'desktop' disposeCallback?: () => boolean callback?: ServerResponse initialProfile?: { token: string; value: AccountDetails['profile'] } completionUrl?: string }\n    新: interface Attempt { locale: 'en_US' | 'zh_CN' clientHeaders: Record<string, string> view: SignInAttemptView controller: AbortController done: Promise<void> running: Promise<void> origin: string loginSource: 'web' | 'desktop' disposeCallback?: Disposable<void> callback?: ServerResponse initialProfile?: { token: string; value: AccountDetails['profile'] } completionUrl?: string }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/account/deepseek-auth",
+    "detail": "签名变化: headers\n    旧: var\n    新: var:Record<string, string>"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/boot/app-boot",
+    "detail": "签名变化: content\n    旧: var\n    新: var:string"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/account/deepseek-account-notifications",
+    "detail": "签名变化: init\n    旧: var\n    新: var:RequestInit"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/account/deepseek-auth",
+    "detail": "签名变化: DeepSeekAuthErrorCode\n    旧: export type DeepSeekAuthErrorCode = /** A second connection of one kind; one model route plugin owns each kind's deployment. */ | 'DUPLICATE_CONNECTION' /** The configured API key is blank or cannot travel in an HTTP header. */ | 'INVALID_CREDENTIAL' /** The connection of the kind an operation reached does not resolve. */ | 'UNRESOLVED_CONNECTION'\n    新: export type DeepSeekAuthErrorCode = /** A second connection of one kind; one model route plugin owns each kind's deployment. */ | 'DUPLICATE_CONNECTION' /** A second source of one kind; the API-key source is built in, so `api-key` is always taken. */ | 'DUPLICATE_SOURCE' /** The configured API key is blank or cannot travel in an HTTP header. */ | 'INVALID_CREDENTIAL' /** The connection of the kind an operation reached does not resolve. */ | 'UNRESOLVED_CONNECTION'"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/api/workspace-files",
+    "detail": "导出（含 re-export）删除: ReadOnlyFileOperations（原声明于 packages/api/workspace-files/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/api/workspace-files",
+    "detail": "签名变化: HostAccess\n    旧: interface HostAccess { readonly fs: ReadOnlyFileOperations /** The execution host's message limit and listing runner; absent for the local filesystem. */ readonly remote?: { readonly maxMessageBytes: number; readonly search: RunRemoteListing } }\n    新: interface HostAccess { readonly fs: WorkspaceFileOperations /** The execution host's file operations, message limit, and listing runner; absent for the local filesystem. */ readonly remote?: { readonly files: ExecHostFileOperations readonly maxMessageBytes: number readonly search: RunRemoteListing } }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/boot/app-boot",
+    "detail": "签名变化: stopped\n    旧: var:StoppedRow[]\n    新: var"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/boot/app-boot",
+    "detail": "签名变化: resume\n    旧: function(ctx:Context,invalidated:readonly Entry[])\n    新: function(composing:Composition,invalidated:readonly Entry[])"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/boot/app-boot",
+    "detail": "导出（含 re-export）删除: FIBER_DISPOSED（原声明于 packages/boot/app-boot/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/boot/app-boot",
+    "detail": "签名变化: inactiveEntries\n    旧: function(ctx:Context,importNow:any)\n    新: function(ctx:Context,importNow:any,?signal:AbortSignal)"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/boot/hmr",
+    "detail": "签名变化: ReloadModule\n    旧: type ReloadModule = { filename: string; moduleNamespace: unknown; plugin: Plugin }\n    新: type ReloadModule = { filename: string; moduleNamespace: unknown; plugin: Component }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/boot/hmr",
+    "detail": "签名变化: ReloadAttempt\n    旧: type ReloadAttempt = (typeof generations)[number] & { replacement: Plugin replacements: ReloadModules activated: Fiber[] }\n    新: type ReloadAttempt = (typeof generations)[number] & { replacement: Component replacements: ReloadModules activated: Fiber[] }"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/boot/hmr",
+    "detail": "导出（含 re-export）删除: wrapper（原声明于 packages/boot/hmr/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/boot/hmr",
+    "detail": "签名变化: ReplacementPlan\n    旧: interface ReplacementPlan { pending: PendingModule[] evicted: Set<string> manifests: Set<string> plugins: Set<Plugin> fibers: Set<Fiber> }\n    新: interface ReplacementPlan { pending: PendingModule[] evicted: Set<string> manifests: Set<string> plugins: Set<Component> fibers: Set<Fiber> }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/api/workspace-files",
+    "detail": "签名变化: after\n    旧: var\n    新: var:{ target: FsTarget; info: FsInfo }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/account/deepseek-account-notifications",
+    "detail": "签名变化: response\n    旧: var:Response\n    新: var"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/bundle/headless",
+    "detail": "签名变化: resolveAgent\n    旧: function(ctx:Context,agents:Context['agents'],sessionId:SessionId,agentOptions:AgentOptions,setup:(agentCtx: Context, agent: Agent) => void | Promise<void>,cwd:string)\n    新: function(ctx:Context,stopped:() => boolean,sessionId:SessionId,agentOptions:AgentOptions,setup:(agentCtx: Context, agent: Agent) => void | Promise<void>,cwd:string)"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/bundle/headless",
+    "detail": "导出（含 re-export）删除: defaultModel（原声明于 packages/bundle/headless/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/computer-use/cua",
+    "detail": "签名变化: CuaConfig\n    旧: export interface CuaConfig { /** Count actions from every Agent using this provider as external input for other connections. Off by default. */ simulateUserInput: boolean /** Override the profile preference. By default, the agent can request system input. */ blockSystemInput?: boolean | undefined /** Ask once per live Session before explicitly requested system keyboard or mouse input. */ requireSystemInputApproval: boolean /** * Timeout in milliseconds for application and system-input approval prompts and the first-use notice; * `false` disables expiry and waits indefinitely. Only profiles that mount `ui-cua` apply it; * other compositions wait indefinitely. */ approvalTimeoutMs: number | false /** * Preset receiving raw cua; every other Agent, with or without a preset, receives cua_run_code while its * program services are available. False registers raw cua globally. */ agentPreset: string | false /** * Register the `computer-use` skill by default while this provider runs and a skill registry is mounted. * Set this field in Cordis configuration files. It is absent from settings forms and changes reload the provider. */ offerSkill: boolean /** Disclose full CUA API guidance through the `computer-use` runtime skill when `offerSkill`, `skills`, and `skill` are available. */ progressiveDisclosure: boolean /** Dedicated persistent program limits, independent of the profile's PTC runtime. */ standaloneRunCode: CuaStandaloneRunCodeConfig /** * Fixed request-image target for screenshots. Omission resolves the target from the Agent's model * route and refuses capture when that route declares no image input. */ screenshotTarget?: CuaScreenshotTargetConfig | undefined /** Legacy grants imported once into profile-scoped storage; later edits are ignored. */ allowedApps: Array<Omit<CuaApplicationGrant, 'id'> & { /** Unbranded digest at the profile configuration boundary; admitted by the Config schema. */ id: string }> /** Absolute helper executable, inside the signed application on macOS. Omit to use the prebuilt helper. */ helperPath?: string /** Retained for existing profiles. The provider starts a prebuilt helper and ignores this timeout. */ buildTimeoutMs: number /** Deadline for one native operation, including capture and AX traversal. */ timeoutMs: number /** Maximum time to connect to or start the shared native helper. */ connectTimeoutMs: number /** Screenshot deadline including time queued behind other native operations. */ screenshotTimeoutMs: number /** Deadline for each individual Accessibility system call. */ axTimeoutMs: number /** Maximum bytes retained for one helper response frame. */ maxResponseBytes: number /** Maximum matches when a search query is provided. */ maxAppMatches: number /** Provider-specific clipboard byte limit for paste. */ maxClipboardBytes: number /** Provider-specific paste wait budget in milliseconds. */ pasteReadTimeoutMs: number /** Maximum UTF-8 bytes admitted for one helper request frame. */ maxRequestBytes: number /** Duration in milliseconds of one same-window drag. */ dragDurationMs: number /** Maximum explicitly requested mouse-button hold in milliseconds; zero allows immediate release only. */ maxClickHoldMs: number /** Number of movement segments dispatched during a drag. */ dragSteps: number /** Delay in milliseconds after each Unicode key-down or key-up event. */ textEventIntervalMs: number /** Native connection cleanup, socket-write and launcher termination budget in milliseconds. */ graceMs: number /** Default node limit when an accessibility read omits maxElements. */ maxElements: number /** Default depth limit when an accessibility read omits maxDepth. */ maxDepth: number }\n    新: export interface CuaConfig { /** Count actions from every Agent using this provider as external input for other connections. Off by default. */ simulateUserInput: boolean /** Override the profile preference. By default, the agent can request system input. */ blockSystemInput?: boolean | undefined /** Ask once per live Session before explicitly requested system keyboard or mouse input. */ requireSystemInputApproval: boolean /** * Timeout in milliseconds for application and system-input approval prompts and the first-use notice; * `false` disables expiry and waits indefinitely. Only profiles that mount `ui-cua` apply it; * other compositions wait indefinitely. */ approvalTimeoutMs: number | false /** * False limits the provider to raw cua. Preset rows choose their tool form. Legacy string IDs * enable the standalone runtime for program rows and Agents without a preset. */ agentPreset: string | false /** * Offer the `computer-use` skill in scopes with a CUA tool and a skill registry. * Set this field in Cordis configuration files. It is absent from settings forms and changes reload the provider. */ offerSkill: boolean /** Disclose full CUA API guidance through the `computer-use` runtime skill when `offerSkill`, `skills`, and `skill` are available. */ progressiveDisclosure: boolean /** Dedicated persistent program limits, independent of the profile's PTC runtime. */ standaloneRunCode: CuaStandaloneRunCodeConfig /** * Fixed request-image target for screenshots. Omission resolves the target from the Agent's model * route and refuses capture when that route declares no image input. */ screenshotTarget?: CuaScreenshotTargetConfig | undefined /** Legacy grants imported once into profile-scoped storage; later edits are ignored. */ allowedApps: Array<Omit<CuaApplicationGrant, 'id'> & { /** Unbranded digest at the profile configuration boundary; admitted by the Config schema. */ id: string }> /** Absolute helper executable, inside the signed application on macOS. Omit to use the prebuilt helper. */ helperPath?: string /** Retained for existing profiles. The provider starts a prebuilt helper and ignores this timeout. */ buildTimeoutMs: number /** Deadline for one native operation, including capture and AX traversal. */ timeoutMs: number /** Maximum time to connect to or start the shared native helper. */ connectTimeoutMs: number /** Screenshot deadline including time queued behind other native operations. */ screenshotTimeoutMs: number /** Deadline for each individual Accessibility system call. */ axTimeoutMs: number /** Maximum bytes retained for one helper response frame. */ maxResponseBytes: number /** Maximum matches when a search query is provided. */ maxAppMatches: number /** Provider-specific clipboard byte limit for paste. */ maxClipboardBytes: number /** Provider-specific paste wait budget in milliseconds. */ pasteReadTimeoutMs: number /** Maximum UTF-8 bytes admitted for one helper request frame. */ maxRequestBytes: number /** Duration in milliseconds of one same-window drag. */ dragDurationMs: number /** Maximum explicitly requested mouse-button hold in milliseconds; zero allows immediate release only. */ maxClickHoldMs: number /** Number of movement segments dispatched during a drag. */ dragSteps: number /** Delay in milliseconds after each Unicode key-down or key-up event. */ textEventIntervalMs: number /** Native connection cleanup, socket-write and launcher termination budget in milliseconds. */ graceMs: number /** Default node limit when an accessibility read omits maxElements. */ maxElements: number /** Default depth limit when an accessibility read omits maxDepth. */ maxDepth: number }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/account/deepseek-account-notifications",
+    "detail": "签名变化: withdrawn\n    旧: var:Promise<void> | undefined\n    新: var"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/core/agent-loop",
+    "detail": "导出（含 re-export）删除: INACTIVE_STATES（原声明于 packages/core/agent-loop/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/core/agent-loop",
+    "detail": "导出（含 re-export）删除: onFactoryTeardown（原声明于 packages/core/agent-loop/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/computer-use/cua/src/application-access.ts",
+    "detail": "签名变化: authorized\n    旧: var\n    新: var:Pick<Selection, 'revoked' | 'revision'>"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: AUTO_REVIEW_DENIED_ERROR_NAME（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: AUTO_REVIEW_DENIED_CODE（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: AUTO_REVIEW_FAILED_ERROR_NAME（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: AUTO_REVIEW_FAILED_CODE（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: REVIEW_POLICY（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: AutoReviewDecision（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: ReviewSourceRole（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: HistoricalUserMessage（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: CallMode（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: HistoricalToolCall（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: HistoricalToolSchema（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: HistoricalEntry（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: ShownSchemas（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: ReviewSnapshot（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: NativeCallEvent（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: PtcStartEvent（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: StepIdentity（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: ScopedPtcStart（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/util/error",
+    "detail": "签名变化: json\n    旧: function(value:unknown)\n    新: var:unknown"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: parseLoggedArguments（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: sameJson（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: loggedSchema（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: isBrowserPrompt（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: isProjectInstruction（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: isCheckpoint（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: isDirectParentInstruction（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: CreationPrompts（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: creationPrompts（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: passedCreationBoundary（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: textRole（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: filteredUserEntries（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: stepIdentity（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/api/session-controller/src/fork-cut.ts",
+    "detail": "签名变化: sameStep\n    旧: function(left:StepIdentity,right:StepIdentity)\n    新: var"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: scopedCallKey（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: scopePtcStarts（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/util/text-search",
+    "detail": "签名变化: starts\n    旧: var:ScopedPtcStart[]\n    新: var:number[]"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/core/session/src/repair.ts",
+    "detail": "签名变化: openStep\n    旧: var:StepIdentity | undefined\n    新: var:number | null"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: toolSchemaEntry（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: nativeAction（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: ptcAction（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: shownSchemaKey（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: snapshotAutoReview（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: nativeCalls（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: nativeByScopedId（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: startsByParent（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: startsBySubCall（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: subCallKey（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: parentKey（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: currentRootCalls（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: currentRootCall（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: currentPtcStart（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: emittedSchemas（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: pushCall（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: visibleParentKeys（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: passedCurrentRoot（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: messageStep（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: isCurrentMessage（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: sawUnstartedSibling（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: isCurrentRoot（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: startsForCall（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: reviewMessages（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: topLevelMemberCount（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: parseDecision（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: risk（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: readDecision（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/experimental/claude-code-mods",
+    "detail": "签名变化: blocks\n    旧: var\n    新: var:ContentBlock[]"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: classifyRisk（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/experimental/auto-review",
+    "detail": "签名变化: denied\n    旧: function(exec:ToolExecution,?reason:string)\n    新: var"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: askUser（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: permissionPresets（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: shownBySession（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: stopListener（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/auto-review",
+    "detail": "导出（含 re-export）删除: stopContribution（原声明于 packages/experimental/auto-review/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/bundle/web-app",
+    "detail": "签名变化: services\n    旧: var\n    新: var:Partial<Context>"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/boot/app-boot",
+    "detail": "签名变化: settle\n    旧: var\n    新: function(composing:Composition)"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/experimental/client-ui-office-frame-forwarding",
+    "detail": "签名变化: DocumentRecord\n    旧: interface DocumentRecord { readonly id: OfficeDocumentId readonly viewKey: string readonly revision: number clientId?: OfficeClientId lease?: AsyncChannel<OfficeRetentionFrame> orphanTimer?: NodeJS.Timeout readonly sessionId: SessionId readonly target: FsTarget readonly version: string readonly format: OfficeOpenedDocument['format'] readonly document: EditorDocument /** Frame-forwarding channel owned by this document view. */ channel?: FrameChannel /** Whether the current engine holds the channel's producer connection. */ attached: boolean /** `performance.now()` of each automatic reconnect inside the current window. */ automaticReconnects: number[] /** Latest slide, including a natural end until the renderer acknowledges it with stop. */ presentation: Extract<OfficeDocumentEvent['event'], { kind: 'presentation' }> | undefined failed?: string unsubscribe: () => void }\n    新: interface DocumentRecord { readonly id: OfficeDocumentId readonly viewKey: string readonly revision: number clientId?: OfficeClientId lease?: AsyncChannel<OfficeRetentionFrame> orphanTimer?: NodeJS.Timeout readonly sessionId: SessionId /** Execution-host identity (`null` for local host, or the remote execution-host id) the document was opened on. */ readonly hostKey: string | null /** Absolute path of the opened file on that host. */ readonly absolutePath: string readonly version: string readonly format: OfficeOpenedDocument['format'] readonly document: EditorDocument /** Frame-forwarding channel owned by this document view. */ channel?: FrameChannel /** Whether the current engine holds the channel's producer connection. */ attached: boolean /** `performance.now()` of each automatic reconnect inside the current window. */ automaticReconnects: number[] /** Latest slide, including a natural end until the renderer acknowledges it with stop. */ presentation: Extract<OfficeDocumentEvent['event'], { kind: 'presentation' }> | undefined failed?: string unsubscribe: () => void }"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/client-ui-office-frame-forwarding",
+    "detail": "导出（含 re-export）删除: TrackedOpenOptions（原声明于 packages/experimental/client-ui-office-frame-forwarding/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/client-ui-office-frame-forwarding",
+    "detail": "导出（含 re-export）删除: workspaceOnHost（原声明于 packages/experimental/client-ui-office-frame-forwarding/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/client-ui-office-frame-forwarding",
+    "detail": "导出（含 re-export）删除: notLocal（原声明于 packages/experimental/client-ui-office-frame-forwarding/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/client-ui-office-frame-forwarding",
+    "detail": "导出（含 re-export）删除: trackedOpen（原声明于 packages/experimental/client-ui-office-frame-forwarding/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/client-ui-sidechat",
+    "detail": "导出（含 re-export）删除: sourceChains（原声明于 packages/experimental/client-ui-sidechat/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/client-ui-sidechat",
+    "detail": "导出（含 re-export）删除: onSessionEvent（原声明于 packages/experimental/client-ui-sidechat/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/interaction/action-cards",
+    "detail": "签名变化: PluginFiber\n    旧: export interface PluginFiber { readonly uid: number | null readonly state: FiberState readonly parent: { readonly fiber: PluginFiber } }\n    新: export interface PluginFiber { readonly isLive: boolean readonly parent: { readonly fiber: PluginFiber } }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/experimental/claude-code-mods/src/host-ops.ts",
+    "detail": "签名变化: track\n    旧: function(operation:Promise<RequestFinishAction>)\n    新: function(dispose:() => void,agent:Agent | undefined)"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/lsp/lsp-stdio",
+    "detail": "导出（含 re-export）删除: stopSetupCancellation（原声明于 packages/lsp/lsp-stdio/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/mcp/mcp-client",
+    "detail": "签名变化: StdioConfig\n    旧: export interface StdioConfig { /** Selects child-process stdio transport. */ transport: 'stdio' /** * Stable local namespace for this server's model-facing tool names * (`mcp__<serverName>__<rawName>`). Must match `[A-Za-z0-9_-]{1,32}` and be * unique among live mcp-client instances in the same registration scope. */ serverName: string /** Executable used to start the server. */ command: string /** Arguments passed directly, without shell interpolation. */ args: string[] /** Extra env vars merged on top of scrubbed ambient env. */ env: Record<string, string> /** Working directory for the child process. */ cwd: string /** Timeout per tool call or resource request in milliseconds. */ toolCallTimeoutMs: number /** Optional budget for one connection attempt plus its initial tool sync, in milliseconds. */ startupTimeoutMs?: number /** Budget for transport closure and local cleanup, in milliseconds (default 5000). */ closeTimeoutMs: number /** Resolve `${credential:…}` in transport strings at runtime and redact resolved values from diagnostics (default false). */ expandTemplates: boolean /** Fail plugin activation when the initial connection or tool synchronization fails. */ failOnStartupError: boolean /** Maximum UTF-8 bytes of attributed server instructions (default 32768). */ maxInstructionBytes?: number /** Automatic reconnect policy after a lost connection; omission uses the defaults. */ reconnect?: ReconnectConfig /** `on-demand` lists the server's tools for agents to load instead of registering them (default `eager`). */ toolLoading: 'eager' | 'on-demand' /** Maximum characters of each tool's summary in an on-demand server's prompt catalog (default 160). */ catalogDescriptionMaxLength: number }\n    新: export interface StdioConfig { /** Selects child-process stdio transport. */ transport: 'stdio' /** * Stable local namespace for this server's model-facing tool names * (`mcp__<serverName>__<rawName>`). Must match `[A-Za-z0-9_-]{1,32}` and be * unique among live mcp-client instances in the same registration scope. */ serverName: string /** Executable used to start the server. */ command: string /** Arguments passed directly, without shell interpolation. */ args: string[] /** Extra env vars merged on top of scrubbed ambient env. */ env: Record<string, string> /** Working directory for the child process. */ cwd: string /** Timeout per tool call or resource request in milliseconds. */ toolCallTimeoutMs: number /** Optional budget for one connection attempt plus its initial tool sync, in milliseconds. */ startupTimeoutMs?: number /** Budget for transport closure and local cleanup, in milliseconds (default 5000). */ closeTimeoutMs: number /** Resolve `${credential:…}` in transport strings at runtime and redact resolved values from diagnostics (default false). */ expandTemplates: boolean /** Fail plugin activation when the initial connection or tool synchronization fails. */ failOnStartupError: boolean /** Maximum UTF-8 bytes of attributed server instructions; longer instructions are cut to fit (default 32768). */ maxInstructionBytes?: number /** Automatic reconnect policy after a lost connection; omission uses the defaults. */ reconnect?: ReconnectConfig /** `on-demand` lists the server's tools for agents to load instead of registering them (default `eager`). */ toolLoading: 'eager' | 'on-demand' /** Maximum characters of each tool's summary in an on-demand server's prompt catalog (default 160). */ catalogDescriptionMaxLength: number }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/mcp/mcp-client",
+    "detail": "签名变化: StreamableHttpConfig\n    旧: export interface StreamableHttpConfig { /** Optional per-entry OAuth identity; passive connections never start browser authorization. */ oauth?: McpOAuthConfig /** Selects Streamable HTTP transport. */ transport: 'streamable-http' /** * Stable local namespace for this server's model-facing tool names * (`mcp__<serverName>__<rawName>`). Must match `[A-Za-z0-9_-]{1,32}` and be * unique among live mcp-client instances in the same registration scope. */ serverName: string /** MCP endpoint URL. */ url: string /** Additional headers attached to MCP requests. */ headers: Record<string, string> /** Timeout per tool call or resource request in milliseconds. */ toolCallTimeoutMs: number /** Optional budget for one connection attempt plus its initial tool sync, in milliseconds. */ startupTimeoutMs?: number /** Budget for transport closure and local cleanup, in milliseconds (default 5000). */ closeTimeoutMs: number /** Resolve `${credential:…}` in transport strings at runtime and redact resolved values from diagnostics (default false). */ expandTemplates: boolean /** Fail plugin activation when the initial connection or tool synchronization fails. */ failOnStartupError: boolean /** Maximum UTF-8 bytes of attributed server instructions (default 32768). */ maxInstructionBytes?: number /** Automatic reconnect policy after a lost connection; omission uses the defaults. */ reconnect?: ReconnectConfig /** `on-demand` lists the server's tools for agents to load instead of registering them (default `eager`). */ toolLoading: 'eager' | 'on-demand' /** Maximum characters of each tool's summary in an on-demand server's prompt catalog (default 160). */ catalogDescriptionMaxLength: number }\n    新: export interface StreamableHttpConfig { /** Optional per-entry OAuth identity; passive connections never start browser authorization. */ oauth?: McpOAuthConfig /** Selects Streamable HTTP transport. */ transport: 'streamable-http' /** * Stable local namespace for this server's model-facing tool names * (`mcp__<serverName>__<rawName>`). Must match `[A-Za-z0-9_-]{1,32}` and be * unique among live mcp-client instances in the same registration scope. */ serverName: string /** MCP endpoint URL. */ url: string /** Additional headers attached to MCP requests. */ headers: Record<string, string> /** Timeout per tool call or resource request in milliseconds. */ toolCallTimeoutMs: number /** Optional budget for one connection attempt plus its initial tool sync, in milliseconds. */ startupTimeoutMs?: number /** Budget for transport closure and local cleanup, in milliseconds (default 5000). */ closeTimeoutMs: number /** Resolve `${credential:…}` in transport strings at runtime and redact resolved values from diagnostics (default false). */ expandTemplates: boolean /** Fail plugin activation when the initial connection or tool synchronization fails. */ failOnStartupError: boolean /** Maximum UTF-8 bytes of attributed server instructions; longer instructions are cut to fit (default 32768). */ maxInstructionBytes?: number /** Automatic reconnect policy after a lost connection; omission uses the defaults. */ reconnect?: ReconnectConfig /** `on-demand` lists the server's tools for agents to load instead of registering them (default `eager`). */ toolLoading: 'eager' | 'on-demand' /** Maximum characters of each tool's summary in an on-demand server's prompt catalog (default 160). */ catalogDescriptionMaxLength: number }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/bundle/web-app",
+    "detail": "签名变化: stopping\n    旧: var:Promise<void> | undefined\n    新: var"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/schedule/schedule",
+    "detail": "导出（含 re-export）删除: controllerChild（原声明于 packages/schedule/schedule/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/shell/bash-local",
+    "detail": "导出（含 re-export）删除: assertServiceableBashConfig（原声明于 packages/shell/bash-local/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/shell/shell-local",
+    "detail": "签名变化: spawnSignal\n    旧: var:AbortSignal | undefined\n    新: var"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/util/file-operations",
+    "detail": "签名变化: classify\n    旧: var:() => { timedOut: boolean; aborted: boolean }\n    新: var"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/shell/bash-local",
+    "detail": "导出（含 re-export）删除: preparationTimedOut（原声明于 packages/shell/bash-local/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/shell/bash-local",
+    "detail": "导出（含 re-export）删除: syncSpawnError（原声明于 packages/shell/bash-local/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/shell/bash-local",
+    "detail": "导出（含 re-export）删除: spawnThrow（原声明于 packages/shell/bash-local/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/shell/shell-local",
+    "detail": "签名变化: spawned\n    旧: var\n    新: var:SubprocessHandle['done']"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/shell/pwsh-local",
+    "detail": "导出（含 re-export）删除: assertServiceablePwshConfig（原声明于 packages/shell/pwsh-local/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/util/file-operations",
+    "detail": "签名变化: FileOperationRequest\n    旧: export type FileOperationRequest = | { readonly op: 'resolve'; readonly path: string; readonly cwd: string | undefined } | { readonly op: 'stat'; readonly path: string } | { readonly op: 'list'; readonly path: string; readonly display: string } | { readonly op: 'lstat'; readonly path: string; readonly cwd: string | undefined } | { readonly op: 'read'; readonly path: string; readonly display: string } | { readonly op: 'readRegular'; readonly path: string; readonly cwd: string | undefined; readonly streamMinSize?: number } | { readonly op: 'text' readonly bytes: Uint8Array /** Bytes of a character split across steps, carried from the previous step. */ readonly tail: Uint8Array /** Bytes of the stream before this step, so the NUL sample stays the one a whole-file read inspects. */ readonly offset: number /** Whether the stream ends after this step, so a character still split at its end is incomplete text. */ readonly final: boolean readonly display: string } | { readonly op: 'bytes'; readonly path: string; readonly display: string; readonly maxBytes: number } | { readonly op: 'byteRange' readonly path: string readonly display: string readonly offset: number readonly length: number } | { readonly op: 'write' readonly path: string readonly display: string readonly content: string | Uint8Array readonly expected: FsWriteIntent | undefined readonly basisMaxBytes: number } | { readonly op: 'edit'; readonly path: string; readonly display: string; readonly edit: FsEditRequest; readonly expected: string | undefined } | { readonly op: 'load' readonly path: string readonly display: string readonly verb: string readonly expected: string | undefined /** A move destination, checked like a write target before the source is read. */ readonly destination?: { readonly path: string; readonly display: string; readonly expected: FsWriteIntent | undefined } } | { readonly op: 'store' readonly path: string readonly display: string readonly verb: string readonly content: string readonly crlf: boolean readonly version: string } | { readonly op: 'delete'; readonly path: string; readonly display: string; readonly expected: string | undefined; readonly basisMaxBytes: number } | { readonly op: 'move' readonly source: string readonly sourceDisplay: string readonly sourceVersion: string readonly destination: string readonly destinationDisplay: string readonly content: string readonly crlf: boolean readonly expected: FsWriteIntent | undefined readonly basisMaxBytes: number }\n    新: export type FileOperationRequest = | { readonly op: 'resolve'; readonly path: string; readonly cwd: string | undefined } | { readonly op: 'stat'; readonly path: string } | { readonly op: 'list'; readonly path: string; readonly display: string } | { readonly op: 'lstat'; readonly path: string; readonly cwd: string | undefined } | { readonly op: 'read'; readonly path: string; readonly display: string } | { readonly op: 'readRegular'; readonly path: string; readonly cwd: string | undefined; readonly streamMinSize?: number } | { readonly op: 'text' readonly bytes: Uint8Array /** Bytes of a character split across steps, carried from the previous step. */ readonly tail: Uint8Array /** Bytes of the stream before this step, so the NUL sample stays the one a whole-file read inspects. */ readonly offset: number /** Whether the stream ends after this step, so a character still split at its end is incomplete text. */ readonly final: boolean readonly display: string } | { readonly op: 'bytes'; readonly path: string; readonly display: string; readonly maxBytes: number } | { readonly op: 'byteRange' readonly path: string readonly display: string readonly offset: number readonly length: number } | { readonly op: 'write' readonly path: string readonly display: string readonly content: string | Uint8Array readonly options: FsWriteOptions /** Write guards belong in options.expected, including on requests assembled with object spread. */ readonly expected?: never readonly basisMaxBytes: number } | { readonly op: 'edit'; readonly path: string; readonly display: string; readonly edit: FsEditRequest; readonly expected: string | undefined } | { readonly op: 'load' readonly path: string readonly display: string readonly verb: string readonly expected: string | undefined /** A move destination, checked like a write target before the source is read. */ readonly destination?: { readonly path: string; readonly display: string; readonly expected: FsWriteIntent | undefined } } | { readonly op: 'store' readonly path: string readonly display: string readonly verb: string readonly content: string readonly crlf: boolean readonly version: string } | { readonly op: 'delete'; readonly path: string; readonly display: string; readonly expected: string | undefined; readonly basisMaxBytes: number } | { readonly op: 'move' readonly source: string readonly sourceDisplay: string readonly sourceVersion: string readonly destination: string readonly destinationDisplay: string readonly content: string readonly crlf: boolean readonly expected: FsWriteIntent | undefined readonly basisMaxBytes: number }"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/util/file-operations",
+    "detail": "导出（含 re-export）删除: newText（原声明于 packages/util/file-operations/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/util/file-operations",
+    "detail": "导出（含 re-export）删除: createMode（原声明于 packages/util/file-operations/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/util/file-operations",
+    "detail": "签名变化: finalMode\n    旧: var\n    新: var:number | undefined"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/util/workspace-path",
+    "detail": "签名变化: fileMediaUrl\n    旧: function(base:string,path:string)\n    新: function(base:string,path:string,?target:FileMediaTarget)"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/web/web",
+    "detail": "导出（含 re-export）删除: DEEPSEEK_MODEL_ROUTES（原声明于 packages/web/web/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/web/web",
+    "detail": "导出（含 re-export）删除: DEEPSEEK_ROUTE_SEARCH_PROVIDER（原声明于 packages/web/web/src/index.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/web/web",
+    "detail": "导出（含 re-export）删除: OTHER_ROUTE_SEARCH_PROVIDER（原声明于 packages/web/web/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/web/web",
+    "detail": "签名变化: WebRuntimeConfig\n    旧: export interface WebRuntimeConfig { /** * Explicit search provider id. Omitted = the usable DeepSeek provider assigned to the route of the model * request, and otherwise auto-select when exactly one usable. */ readonly searchProvider: Volatile<string | undefined> /** Explicit fetch provider id. Omitted = auto-select when exactly one usable. */ readonly fetchProvider: Volatile<string | undefined> }\n    新: export interface WebRuntimeConfig { /** * Explicit search provider id. Omitted = the usable DeepSeek Search API provider, and otherwise * auto-select when exactly one usable. */ readonly searchProvider: Volatile<string | undefined> /** Explicit fetch provider id. Omitted = auto-select when exactly one usable. */ readonly fetchProvider: Volatile<string | undefined> }"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/web/web",
+    "detail": "导出（含 re-export）删除: preferredId（原声明于 packages/web/web/src/index.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/web/web",
+    "detail": "签名变化: capSources\n    旧: function(result:WebSearchResult,maxResults:number | undefined)\n    新: function(result:R,maxResults:number | undefined)"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/account/deepseek-account/src/types.ts",
+    "detail": "导出（含 re-export）删除: AccountRequestCredential（原声明于 packages/account/deepseek-account/src/types.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/account/deepseek-chat-import/src/export-requests.ts",
+    "detail": "签名变化: ChatHistoryExport\n    旧: export type ChatHistoryExport = /** The account has never used DeepSeek chat. */ | { readonly status: 'no-chat-user' } /** No export was ever requested. */ | { readonly status: 'none' } /** The latest export's result is past its retention. */ | { readonly status: 'expired' } /** The latest export waits for a worker, is being written, or failed. */ | { readonly status: 'queued' | 'running' | 'failed' } | { readonly status: 'finished' /** Signed link to the export ZIP; fetching it needs no credential. HTTPS, or loopback HTTP under `allowLoopbackHttp`. */ readonly downloadUrl: string /** When the server finished the export, in Unix milliseconds. */ readonly exportedAt: number }\n    新: export type ChatHistoryExport = /** The account has never used DeepSeek chat. */ | { readonly status: 'no-chat-user' } /** No export was ever requested. */ | { readonly status: 'none' } /** The latest export's result is past its retention. */ | { readonly status: 'expired' } /** The latest export waits for a worker, is being written, or failed. */ | { readonly status: 'queued' | 'running' | 'failed' } | { readonly status: 'finished' /** Signed link to the export ZIP; fetching it needs no credential. HTTPS, or loopback HTTP beside a loopback HTTP Harness API. */ readonly downloadUrl: string /** When the server finished the export, in Unix milliseconds. */ readonly exportedAt: number }"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/account/deepseek-account/src/types.ts",
+    "detail": "导出（含 re-export）删除: ChatHistoryExportAccess（原声明于 packages/account/deepseek-account/src/types.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/account/deepseek-chat-import/src/export-requests.ts",
+    "detail": "签名变化: AccountExportSource\n    旧: export type AccountExportSource = Pick<DeepSeekAccount, 'openChatHistoryExport'>\n    新: export interface AccountExportSource { /** * Open the export requests of the account signed in now. * @param client - identity of the requesting UI, sent with each request. * @returns the requests. */ open(client: AccountClientMetadata): AccountExportAccess }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/account/deepseek-chat-import/src/account-export.ts",
+    "detail": "签名变化: AccountExportRequest\n    旧: export interface AccountExportRequest { /** Identity of the requesting UI, which the account service sends with each request. */ readonly client: AccountClientMetadata /** Wait between two reads of the export task, in milliseconds. */ readonly pollIntervalMs: number /** Longest wait for the server to finish the export, in milliseconds. */ readonly waitTimeoutMs: number /** Largest accepted export, in bytes. */ readonly maxBytes: number /** Directory the download is staged in. */ readonly stagingDirectory: string /** Reports that the export was requested, then each wait for the server. */ readonly onState: (state: 'requesting' | 'waiting') => void /** Reports the bytes downloaded so far and the declared size, or null when the download declared none. */ readonly onDownload: (received: number, total: number | null) => void }\n    新: export interface AccountExportRequest { /** Identity of the requesting UI, sent with each export request. */ readonly client: AccountClientMetadata /** Wait between two reads of the export task, in milliseconds. */ readonly pollIntervalMs: number /** Longest wait for the server to finish the export, in milliseconds. */ readonly waitTimeoutMs: number /** Largest accepted export, in bytes. */ readonly maxBytes: number /** Directory the download is staged in. */ readonly stagingDirectory: string /** Reports that the export was requested, then each wait for the server. */ readonly onState: (state: 'requesting' | 'waiting') => void /** Reports the bytes downloaded so far and the declared size, or null when the download declared none. */ readonly onDownload: (received: number, total: number | null) => void }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/account/deepseek-chat-import/src/upload.ts",
+    "detail": "签名变化: AccountRouteHandler\n    旧: export interface AccountRouteHandler extends UploadRouteHandler { /** * Read the account service mounted now. * @returns its export operations, or undefined when the composition has no account service. */ account(): AccountExportSource | undefined /** Wait between two reads of the export task, in milliseconds. */ readonly pollIntervalMs: number /** Longest wait for the server to finish the export, in milliseconds. */ readonly waitTimeoutMs: number }\n    新: export interface AccountRouteHandler extends UploadRouteHandler { /** * Read the account service mounted now. * @returns its export requests, or undefined when the composition has no account service. */ account(): AccountExportSource | undefined /** Wait between two reads of the export task, in milliseconds. */ readonly pollIntervalMs: number /** Longest wait for the server to finish the export, in milliseconds. */ readonly waitTimeoutMs: number }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/api/session-controller/src/types.ts",
+    "detail": "签名变化: SessionPromptValue\n    旧: export interface SessionPromptValue { readonly accepted: true }\n    新: export interface SessionPromptValue { readonly accepted: true /** True when the prompt bypassed the pending queue directly into step admission. */ readonly admitted?: boolean }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/api/workspace-controller/src/types.ts",
+    "detail": "签名变化: WorkspaceCreateRequest\n    旧: export interface WorkspaceCreateRequest { readonly path: string }\n    新: export interface WorkspaceCreateRequest { readonly path: string /** * Create the Workspace although its directory is inside the Host's configured installation directory, instead of * refusing the request as `workspace/installation-directory`. */ readonly acceptInstallationDirectory?: boolean }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/api/workspace-controller/src/types.ts",
+    "detail": "签名变化: EnvironmentUpdateRequest\n    旧: export interface EnvironmentUpdateRequest { readonly environmentId: EnvironmentId /** * The complete new list of resources, at least one, the main directory first. A directory's `path` is any * fully qualified spelling of it; the stored record holds the physical path. */ readonly resources: readonly EnvironmentResource[] }\n    新: export interface EnvironmentUpdateRequest { readonly environmentId: EnvironmentId /** * The complete new list of resources, at least one, the main directory first. A directory's `path` is any * fully qualified spelling of it; the stored record holds the physical path. */ readonly resources: readonly EnvironmentResource[] /** * Store the list although it adds a directory inside the Host's configured installation directory, instead of * refusing the request as `workspace/installation-directory`. */ readonly acceptInstallationDirectory?: boolean }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/api/workspace-controller/src/types.ts",
+    "detail": "签名变化: EnvironmentResourcesCheckValue\n    旧: export interface EnvironmentResourcesCheckValue { /** The checked resources that are unavailable now, in the order they were given. */ readonly unavailable: readonly EnvironmentResource[] }\n    新: export interface EnvironmentResourcesCheckValue { /** The checked resources that are unavailable now, in the order they were given. */ readonly unavailable: readonly EnvironmentResource[] /** * The checked directories that are the Host's configured installation directory or below it, in the order they * were given; omitted while the Host has no installation directory configured. */ readonly insideInstallationDirectory?: readonly EnvironmentResource[] }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/api/workspace-controller/src/types.ts",
+    "detail": "签名变化: WorkspaceBaseline\n    旧: export interface WorkspaceBaseline { readonly items: readonly WorkspaceView[] /** The default environment of each Workspace in `items`, in the same order. */ readonly environments: readonly EnvironmentView[] readonly archivedSessionIds: readonly SessionId[] /** Registry-global pin set, most recently pinned first. */ readonly pinnedSessionIds: readonly SessionId[] }\n    新: export interface WorkspaceBaseline { readonly items: readonly WorkspaceView[] /** The default environment of each Workspace in `items`, in the same order. */ readonly environments: readonly EnvironmentView[] readonly archivedSessionIds: readonly SessionId[] /** Registry-global pin set, most recently pinned first. */ readonly pinnedSessionIds: readonly SessionId[] /** Workspace operations the Host supports. */ readonly capabilities: WorkspaceCapabilities }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/boot/app-boot/src/profile.ts",
+    "detail": "签名变化: bundlePluginConflict\n    旧: function(name:string,first:ProfileLayer,later:ProfileLayer)\n    新: function(row:string,first:{ layer: ProfileLayer; name: string },later:{ layer: ProfileLayer; name: string })"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/boot/app-boot/src/profile-resolution/resolver.ts",
+    "detail": "签名变化: ResolutionRoute\n    旧: type ResolutionRoute = | { readonly kind: 'interception'; readonly entry: RuntimeResolutionEntry; readonly after: string } | { readonly kind: 'native-after-interception'; readonly parent: string } | { readonly kind: 'native'; readonly packageDir?: string }\n    新: type ResolutionRoute = | { readonly kind: 'interception' readonly entry: RuntimeResolutionEntry readonly after: string readonly request?: string } | { readonly kind: 'native-after-interception'; readonly parent: string; readonly request?: string } | { readonly kind: 'native'; readonly packageDir?: string }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/boot/app-boot/src/profile-resolution/resolver.ts",
+    "detail": "签名变化: CommonJsLookup\n    旧: interface CommonJsLookup { readonly cacheable: boolean resolveNative(searchPaths: readonly string[]): string resolveEntry(entry: RuntimeResolutionEntry, after: string): string }\n    新: interface CommonJsLookup { readonly cacheable: boolean resolveNative(searchPaths: readonly string[]): string resolveEntry(entry: RuntimeResolutionEntry, after: string, request: string): string }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/util/file-operations",
+    "detail": "签名变化: invalid\n    旧: function(spec:string,reason:string)\n    新: var"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/client/ui-conversation/src/submission-settings.ts",
+    "detail": "签名变化: ConversationSettings\n    旧: export interface ConversationSettings { /** Delivery mode for plain Enter while the addressed agent is busy. */ busyEnter: BusyEnterBehavior }\n    新: export interface ConversationSettings { /** Delivery mode for Send and collapsed-composer Enter while the addressed agent is busy. */ busyEnter: BusyEnterBehavior }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/computer-use/cua/src/tool-registration.ts",
+    "detail": "签名变化: registerComputerUseProvider\n    旧: function(ctx:Context,rules:string | undefined,getApiGuidance:() => string,isDisclosing:() => boolean,fallbackToRules:boolean)\n    新: function(ctx:Context,rules:string | undefined,getApiGuidance:() => string,isDisclosing:() => boolean)"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/computer-use/cua/src/tool-registration.ts",
+    "detail": "导出（含 re-export）删除: removeTool（原声明于 packages/computer-use/cua/src/tool-registration.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/computer-use/cua/src/tool-registration.ts",
+    "detail": "导出（含 re-export）删除: removePrompt（原声明于 packages/computer-use/cua/src/tool-registration.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/computer-use/cua/src/tool-registration.ts",
+    "detail": "导出（含 re-export）删除: skillFiber（原声明于 packages/computer-use/cua/src/tool-registration.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/computer-use/cua/src/tool-registration.ts",
+    "detail": "导出（含 re-export）删除: modeOf（原声明于 packages/computer-use/cua/src/tool-registration.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/computer-use/cua/src/tool-registration.ts",
+    "detail": "导出（含 re-export）删除: skillContent（原声明于 packages/computer-use/cua/src/tool-registration.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/computer-use/cua/src/tool-registration.ts",
+    "detail": "导出（含 re-export）删除: resync（原声明于 packages/computer-use/cua/src/tool-registration.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/computer-use/cua/src/tool-registration.ts",
+    "detail": "导出（含 re-export）删除: resyncAll（原声明于 packages/computer-use/cua/src/tool-registration.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/core/tool-registry-ptc/src/ts-types.ts",
+    "detail": "签名变化: TypeDocument\n    旧: interface TypeDocument { readonly parts: readonly (string | TypeDocument)[] readonly containsUnionOrIntersection: boolean }\n    新: interface TypeDocument { readonly parts: readonly (string | TypeDocument)[] readonly containsUnionOrIntersection: boolean /** Complete members of a named union's object variant, including optionality and documentation. */ readonly fields?: ReadonlySet<string> }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/core/tool-registry-ptc/src/ts-types.ts",
+    "detail": "签名变化: SchemaRenderFrame\n    旧: interface SchemaRenderFrame { readonly node: JsonSchemaNode readonly indent: number phase: 'start' | 'children' kind?: 'oneOf' | 'array' | 'object' children: { node: JsonSchemaNode; indent: number }[] childIndex: number childDocuments: TypeDocument[] entries: [string, JsonSchemaNode][] }\n    新: interface SchemaRenderFrame { readonly node: JsonSchemaNode readonly indent: number phase: 'start' | 'children' kind?: 'oneOf' | 'array' | 'object' unionTitle?: string children: { node: JsonSchemaNode; indent: number }[] childIndex: number childDocuments: TypeDocument[] entries: [string, JsonSchemaNode][] }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/core/tool-registry-ptc/src/ts-types.ts",
+    "detail": "签名变化: renderSupportedSchema\n    旧: function(schema:JsonSchemaNode,indent:number)\n    新: function(schema:JsonSchemaNode,indent:number,?aliases:Map<string, string>)"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/core/tools/src/presentation.ts",
+    "detail": "签名变化: WebSource\n    旧: export interface WebSource { /** The source URL. */ url: string /** The source title, when the provider returned one. */ title?: string /** A short excerpt or summary, when the provider returned one. */ snippet?: string /** Publication/crawl timestamp as a provider-supplied ISO-8601 string, when present. */ publishedAt?: string }\n    新: export interface WebSource { /** The source URL. */ url: string /** The source title, when the provider returned one. */ title?: string /** A short excerpt or summary, when the provider returned one. */ snippet?: string /** Publication/crawl timestamp as a provider-supplied ISO-8601 string, when present. */ publishedAt?: string /** The image an image search matched on the page at `url`; absent on a web-page source. */ image?: WebSourceImage }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/experimental/client-ui-office-frame-forwarding/src/types.ts",
+    "detail": "签名变化: OfficeOpenRequest\n    旧: export interface OfficeOpenRequest { /** Document address retained as view identity, never interpreted as a Host path. */ readonly address: string /** Stable tab occurrence, independent of its document revision. */ readonly owner: Branded<'TabId'> /** Nonnegative safe integer. A different revision replaces the document at this tab and address. */ readonly revision: number /** Absolute path or path relative to the Session workspace root. */ readonly path: string }\n    新: export interface OfficeOpenRequest { /** Document address retained as view identity, never interpreted as a Host path. */ readonly address: string /** Stable tab occurrence, independent of its document revision. */ readonly owner: Branded<'TabId'> /** Nonnegative safe integer. A different revision replaces the document at this tab and address. */ readonly revision: number /** Non-local execution host identifier; omit for the local filesystem. */ readonly hostId?: string /** Absolute file path on the addressed execution host (or the local filesystem). */ readonly path: string }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/experimental/client-ui-office-frame-forwarding/src/types.ts",
+    "detail": "签名变化: OfficePreviewAvailability\n    旧: export interface OfficePreviewAvailability { /** True when a native Kit runtime, Desktop frame forwarding, and the workspace files share this Host. */ readonly local: boolean }\n    新: export interface OfficePreviewAvailability { /** True when the Host supports native Kit preview and frame forwarding for local or remote files. */ readonly local: boolean }"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/client-ui-sidechat/src/types.ts",
+    "detail": "导出（含 re-export）删除: SidechatArchiveUnusedRequest（原声明于 packages/experimental/client-ui-sidechat/src/types.ts）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/experimental/client-ui-sidechat/src/types.ts",
+    "detail": "导出（含 re-export）删除: SidechatArchiveUnusedValue（原声明于 packages/experimental/client-ui-sidechat/src/types.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/experimental/im-connector/src/types.ts",
+    "detail": "签名变化: ImConnectorPlatform\n    旧: export interface ImConnectorPlatform<O = unknown> { /** Platform id stored on its bots; unique among active registrations. */ id: string /** Resolves and validates a bot's stored options. */ options: z<Record<string, unknown>, O> /** The Satori adapter plugin one bot runs. */ adapter: Plugin /** * Satori bot id the adapter registers for one application. * @param appId - the platform application id. * @returns the id the adapter's bot carries, e.g. `lark:<appId>`. */ satoriId(appId: string): string /** * Configuration of the adapter instance of one bot. * @param bot - the stored bot. * @param options - its options as the `options` schema resolved them. * @param secret - its application secret. * @returns the configuration passed to `adapter`. */ adapterConfig(bot: ImBot, options: O, secret: string): unknown /** * Create a platform application through a conversation with the human, e.g. a QR code the human scans to create * the application on the platform. Absent, bots of the platform are created only from credentials the human * supplies. * @param session - the requested options, label, cancellation and the interaction callbacks. * @returns the new application's credentials. * @throws when the platform refuses or the human declines; aborting `session.signal` rejects it. */ provision?(session: ImProvisionSession<O>): Promise<ImProvisioned> /** * Inspect whether the platform application of one bot is set up to run it: published, granted the permissions and * subscribed to the events its adapter needs. Absent, the readiness of the platform's bots is `unknown`. * @param bot - the stored bot. * @param options - its options as the `options` schema resolved them. * @param secret - its application secret. * @param signal - aborts the inspection. * @returns the readiness of the application. */ check?(bot: ImBot, options: O, secret: string, signal: AbortSignal): Promise<ImBotReadiness> /** * Avatar of one platform user as a bot's application sees them, derived without a request. Absent, or answering * undefined, the platform offers no such image. * @param bot - the stored bot. * @param userId - the user's platform id, e.g. the bot's `owner`. * @returns the image URL. */ userAvatar?(bot: ImBot, userId: string): string | undefined }\n    新: export interface ImConnectorPlatform<O = unknown> { /** Platform id stored on its bots; unique among active registrations. */ id: string /** Resolves and validates a bot's stored options. */ options: z<Record<string, unknown>, O> /** The Satori adapter plugin one bot runs. */ adapter: Component /** * Satori bot id the adapter registers for one application. * @param appId - the platform application id. * @returns the id the adapter's bot carries, e.g. `lark:<appId>`. */ satoriId(appId: string): string /** * Configuration of the adapter instance of one bot. * @param bot - the stored bot. * @param options - its options as the `options` schema resolved them. * @param secret - its application secret. * @returns the configuration passed to `adapter`. */ adapterConfig(bot: ImBot, options: O, secret: string): unknown /** * Create a platform application through a conversation with the human, e.g. a QR code the human scans to create * the application on the platform. Absent, bots of the platform are created only from credentials the human * supplies. * @param session - the requested options, label, cancellation and the interaction callbacks. * @returns the new application's credentials. * @throws when the platform refuses or the human declines; aborting `session.signal` rejects it. */ provision?(session: ImProvisionSession<O>): Promise<ImProvisioned> /** * Inspect whether the platform application of one bot is set up to run it: published, granted the permissions and * subscribed to the events its adapter needs. Absent, the readiness of the platform's bots is `unknown`. * @param bot - the stored bot. * @param options - its options as the `options` schema resolved them. * @param secret - its application secret. * @param signal - aborts the inspection. * @returns the readiness of the application. */ check?(bot: ImBot, options: O, secret: string, signal: AbortSignal): Promise<ImBotReadiness> /** * Avatar of one platform user as a bot's application sees them, derived without a request. Absent, or answering * undefined, the platform offers no such image. * @param bot - the stored bot. * @param userId - the user's platform id, e.g. the bot's `owner`. * @returns the image URL. */ userAvatar?(bot: ImBot, userId: string): string | undefined }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/account/deepseek-chat-import/src/export-requests.ts",
+    "detail": "签名变化: Answer\n    旧: type Answer = { readonly status: number; readonly body: unknown }\n    新: interface Answer { readonly bizCode: number readonly bizData: unknown }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/experimental/webworker-runtime/src/worker-host.ts",
+    "detail": "签名变化: HostContext\n    旧: export interface HostContext { logger: { exporter(exporter: LogExporter): unknown } get(service: string): unknown provide(name: string, value: unknown): void plugin(plugin: unknown, config?: unknown): Promise<unknown> fiber: { dispose(): Promise<void> } }\n    新: export interface HostContext { logger: { exporter(exporter: LogExporter): unknown } get(service: string): unknown provide(name: string, value: unknown): void use(plugin: unknown, config?: unknown): Promise<unknown> fiber: { dispose(): Promise<void> } }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/extensions/cordis-host-runner/src/guard.ts",
+    "detail": "签名变化: guardedPlugin\n    旧: function(plugin:Plugin,reportFailure:(error: Error) => void)\n    新: function(plugin:Component,reportFailure:(error: Error) => void)"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/extensions/cordis-host-runner/src/guard.ts",
+    "detail": "签名变化: pluginName\n    旧: function(plugin:Plugin)\n    新: function(plugin:Component)"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/interaction/permission-presets/src/types.ts",
+    "detail": "签名变化: PresetOption\n    旧: export interface PresetOption { /** Stable option value: a configured preset key, live `auto`, or derived `custom`. */ value: string /** The display label. */ name: string /** One user-facing sentence on what the value means; omitted when not configured. */ description?: string }\n    新: export interface PresetOption { /** Stable option value: a configured preset key, live `auto`, or derived `custom`. */ value: string /** The display label. */ name: string /** One user-facing sentence on what the value means; omitted when not configured. */ description?: string /** * Present on a preset that a user may select only after acknowledging its * risk. A client without a warning to show for it does not offer the preset. */ requiresConfirmation?: true }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/interaction/permission-presets/src/types.ts",
+    "detail": "签名变化: PermissionCatalog\n    旧: export interface PermissionCatalog { /** Every currently selectable preset, in contribution order. */ options: PresetOption[] /** Configured presets eligible as defaults for future sessions. */ defaultOptions: PresetOption[] /** Effective default when the Config field is omitted. */ defaultPreset: string }\n    新: export interface PermissionCatalog { /** Every currently selectable preset, in contribution order. */ options: PresetOption[] /** Currently available presets eligible as defaults for future sessions. */ defaultOptions: PresetOption[] /** Effective default when the Config field is omitted. */ defaultPreset: string }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/preset/agent-preset-registry/src/definition.ts",
+    "detail": "签名变化: PresetDefinition\n    旧: export interface PresetDefinition { readonly id: string readonly name?: string readonly description?: string readonly order?: number readonly plugins: readonly (Omit<EntryOptions, 'id' | 'disabled'> & { id?: string; disabled?: EntryOptions['disabled'] | JsExpr })[] }\n    新: export interface PresetDefinition { readonly id: string readonly name?: string readonly description?: string readonly order?: number /** Hidden presets can still run by id. Legacy presets join the picker when enabled in Settings. */ readonly availability?: typeof PRESET_AVAILABILITIES[number] readonly plugins: readonly (Omit<EntryOptions, 'id' | 'disabled'> & { id?: string; disabled?: EntryOptions['disabled'] | JsExpr })[] }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/schedule/schedule/src/source-types.ts",
+    "detail": "签名变化: SourceErrorCode\n    旧: export type SourceErrorCode = | 'SOURCE_CLOSED' | 'SOURCE_DISPOSAL_FAILED' | 'SOURCE_INPUT_TOO_LARGE' | 'SOURCE_TASK_RECEIVER_UNAVAILABLE' | 'SOURCE_TASK_UNAVAILABLE' | 'SOURCE_TASK_BUSY' | 'SOURCE_TASK_INACTIVE'\n    新: export type SourceErrorCode = | 'SOURCE_CLOSED' | 'SOURCE_INPUT_TOO_LARGE' | 'SOURCE_TASK_RECEIVER_UNAVAILABLE' | 'SOURCE_TASK_UNAVAILABLE' | 'SOURCE_TASK_BUSY' | 'SOURCE_TASK_INACTIVE'"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/test-support/agent-loop-testkit/src/session-fixtures.ts",
+    "detail": "导出（含 re-export）删除: assertCallerActive（原声明于 packages/test-support/agent-loop-testkit/src/session-fixtures.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/typert/generator/src/emit/emitter.ts",
+    "detail": "签名变化: SchemaArtifact\n    旧: interface SchemaArtifact { readonly definitions: readonly string[] readonly exports: readonly SchemaExport[] boundary(key: string): string encoder(key: string): string | undefined }\n    新: interface SchemaArtifact { readonly definitions: readonly string[] readonly exports: readonly SchemaExport[] boundary(key: string): string encoder(key: string): string | undefined clientResult?(key: string): string | undefined }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/typert/generator/src/emit/emitter.ts",
+    "detail": "签名变化: BoundarySchemaRoot\n    旧: interface BoundarySchemaRoot { readonly key: string readonly type: TypeNodeId /** Reject unknown fields in declared objects reached from this root. */ readonly closedObjects?: true }\n    新: interface BoundarySchemaRoot { readonly key: string readonly type: TypeNodeId /** Reject unknown fields in declared objects reached from this root. */ readonly closedObjects?: true /** Only unary results can carry attachments. */ readonly result?: true }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/typert/generator/src/emit/emitter.ts",
+    "detail": "签名变化: invocationSchemas\n    旧: function(renderer:TypeGraphRenderer,schemas:readonly SchemaModel[],roots:readonly BoundarySchemaRoot[])\n    新: function(renderer:TypeGraphRenderer,schemas:readonly SchemaModel[],roots:readonly BoundarySchemaRoot[],target:'host' | 'client')"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/typert/generator/src/emit/emitter.ts",
+    "detail": "签名变化: SchemaEmitter\n    旧: class(renderer:TypeGraphRenderer,schemas:readonly SchemaModel[],boundaries:readonly BoundarySchemaRoot[],options:{ readonly closedObjects?: boolean },identifiers:any)\n    新: class(renderer:TypeGraphRenderer,schemas:readonly SchemaModel[],boundaries:readonly BoundarySchemaRoot[],options:{ readonly closedObjects?: boolean; readonly blob?: boolean },identifiers:any)"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/typert/generator/src/emit/emitter.ts",
+    "detail": "签名变化: strictCodec\n    旧: function(boundary:RemoteBoundaryModel,schema:string,?encoder:string,?projection:string,?description:string)\n    新: function(boundary:RemoteBoundaryModel,schema:string,?encoder:string,?projection:string,?description:string,?decoded:string)"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/typert/protocol/src/types.ts",
+    "detail": "签名变化: RemoteDecoded\n    旧: export type RemoteDecoded<Value> = Value extends Uint8Array ? Uint8Array<ArrayBuffer> : Value extends string | number | boolean | bigint | symbol ? Value : Value extends object ? { [Key in keyof Value]: RemoteDecoded<Value[Key]> } : Value\n    新: export type RemoteDecoded<Value> = Value extends Uint8Array ? Blob : Value extends string | number | boolean | bigint | symbol ? Value : Value extends object ? { [Key in keyof Value]: RemoteDecoded<Value[Key]> } : Value"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/typert/protocol/src/types.ts",
+    "detail": "签名变化: TypertCodec\n    旧: export type TypertCodec<Value = unknown> = | TypertRemoteValue<Value> & { readonly mode: 'strict' readonly typeSymbol: string /** * Decode a unary result whose fields require type-specific handling. * @param value - result reconstructed by the RPC carrier. * @returns the validated result, retaining native byte views. */ readonly decode?: ((value: unknown) => unknown) | undefined /** * Project typed binary fields into RPC result attachments. * @param value - native unary result. * @param writeBytes - records a byte view at its result-relative path and returns its JSON placeholder. * @returns JSON metadata with untouched JSON subtrees retained. */ readonly encode?: ((value: unknown, writeBytes: (bytes: Uint8Array, path: readonly (string | number)[]) => null) => unknown) | undefined } | { readonly mode: 'src-json' }\n    新: export type TypertCodec<Value = unknown> = | TypertRemoteValue<Value> & { readonly mode: 'strict' readonly typeSymbol: string /** * Decode a unary result whose fields require type-specific handling. * @param value - result reconstructed by the RPC carrier. * @returns the validated result, retaining browser Blob attachments. */ readonly decode?: ((value: unknown) => unknown) | undefined /** * Project typed binary fields into RPC result attachments. * @param value - native unary result. * @param writeBytes - records a byte view at its result-relative path and returns its JSON placeholder. * @returns JSON metadata with untouched JSON subtrees retained. */ readonly encode?: ((value: unknown, writeBytes: (bytes: Uint8Array, path: readonly (string | number)[]) => null) => unknown) | undefined } | { readonly mode: 'src-json' }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/util/package-manifest/src/types.ts",
+    "detail": "签名变化: DshBundleManifest\n    旧: export interface DshBundleManifest { /** Supported Node Host platform names; omission allows every operating system. */ platforms?: string[] /** One patch file path, or an ordered list applied in sequence, each relative to the declaring package root. */ patch: string | string[] /** Show the bundle in GUI lists before the profile enables or installs it; omission means true. */ listedByDefault?: boolean }\n    新: export interface DshBundleManifest { /** Supported Node Host platform names; omission allows every operating system. */ platforms?: string[] /** One patch file path, or an ordered list applied in sequence, each relative to the declaring package root. */ patch: string | string[] /** Allow listing in Plugins and recommendation catalogs before the profile enables or installs the bundle. Defaults to true. */ listedByDefault?: boolean }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "签名变化: WebSearchArgs\n    旧: interface WebSearchArgs { queries: string[] }\n    新: interface WebSearchArgs { queries?: string[] type?: string image?: { source: string region?: { x_min?: number; y_min?: number; x_max?: number; y_max?: number } } }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "签名变化: runSearchQueries\n    旧: function(ctx:Context,queries:string[],maxResults:number,llmProvider:string | undefined,signal:AbortSignal)\n    新: function(ctx:Context,queries:readonly string[],maxResults:number,signal:AbortSignal)"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "导出（含 re-export）删除: searches（原声明于 packages/web/tool-web/src/search.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "签名变化: mergeSearchResults\n    旧: function(queries:string[],results:WebSearchResult[],maxResults:number)\n    新: function(queries:readonly string[],results:readonly { readonly content?: string; readonly sources: readonly S[]; readonly truncated: boolean }[],maxResults:number,keyOf:(source: S) => string)"
+  },
+  {
+    "severity": "breaking",
+    "kind": "ast-export-removed",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "导出（含 re-export）删除: llmProvider（原声明于 packages/web/tool-web/src/search.ts）"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/web/web/src/types.ts",
+    "detail": "签名变化: WebSearchRequest\n    旧: export interface WebSearchRequest { readonly query: string /** * Upper bound on returned sources; the seam truncates to it. Omitted = no * bound. `dsh-tool-web` always sets it. A provider whose API supports a * result-count control (the DeepSeek Search API's `count`) should apply it * at the request layer as a cost/latency optimization; the seam enforces the * bound regardless. */ readonly maxResults?: number /** * Provider route id of the model request this search serves. While no search * provider is configured, the seam selects with it, as `searchReady()` selects * with its argument. Omitted = the search serves no model request. */ readonly llmProvider?: string }\n    新: export interface WebSearchRequest { readonly query: string /** * Upper bound on returned sources; the seam truncates to it. Omitted = no * bound. `dsh-tool-web` always sets it. A provider whose API supports a * result-count control (the DeepSeek Search API's `count`) should apply it * at the request layer as a cost/latency optimization; the seam enforces the * bound regardless. */ readonly maxResults?: number }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/web/web/src/types.ts",
+    "detail": "签名变化: WebSearchSource\n    旧: export interface WebSearchSource { readonly url: string readonly title?: string /** Short excerpt suited to display. */ readonly snippet?: string /** Longer excerpt suited to model reading; consumers bound its length. */ readonly summary?: string /** Publication/crawl timestamp as a provider-supplied ISO-8601 string. */ readonly publishedAt?: string }\n    新: export interface WebSearchSource { readonly url: string readonly title?: string /** Short excerpt suited to display. */ readonly snippet?: string /** Longer excerpt suited to model reading; consumers bound its length. */ readonly summary?: string /** Publication/crawl timestamp as a provider-supplied ISO-8601 string. */ readonly publishedAt?: string /** The matched image on the page at `url`; present on every source of an image search. */ readonly image?: WebSearchSourceImage }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/web/web/src/types.ts",
+    "detail": "签名变化: WebSearchProvider\n    旧: export interface WebSearchProvider { readonly id: string /** Display name of this provider; consumers display `id` when it is omitted. */ readonly title?: string /** * What a provider picker shows under this provider when it is selected: what the provider * is suited for and what it costs or cannot do. Translations are keyed by lowercase language * id with a required English entry; consumers show nothing when it is omitted. */ readonly description?: LocalizedText /** Cheap local usability check; must not make network calls. */ available(): boolean /** * Whether a search made for a model request on the `llmProvider` chat route has a * credential to send. Checks configuration only and must not make network calls. * Omitted = ready. * @param llmProvider - the provider route id of the model request, when known. * @returns false when that request's searches could not authenticate. */ ready?(llmProvider: string | undefined): Promise<boolean> /** Run one search; honor `signal` for cancellation. */ search(request: WebSearchRequest, signal?: AbortSignal): Promise<WebSearchResult> }\n    新: export interface WebSearchProvider { readonly id: string /** Display name of this provider; consumers display `id` when it is omitted. */ readonly title?: string /** * What a provider picker shows under this provider when it is selected: what the provider * is suited for and what it costs or cannot do. Translations are keyed by lowercase language * id with a required English entry; consumers show nothing when it is omitted. */ readonly description?: LocalizedText /** Cheap local usability check; must not make network calls. */ available(): boolean /** * Whether a search made for a model request on the `llmProvider` chat route has a * credential to send. Checks configuration only and must not make network calls. * Omitted = ready. * @param llmProvider - the provider route id of the model request, when known. * @returns false when that request's searches could not authenticate. */ ready?(llmProvider: string | undefined): Promise<boolean> /** Run one search; honor `signal` for cancellation. */ search(request: WebSearchRequest, signal?: AbortSignal): Promise<WebSearchResult> /** * Run one image search; honor `signal` for cancellation. Omitted = the * provider has no image search, and the seam fails an image search that * selects it with `WEB_IMAGE_SEARCH_UNSUPPORTED`. */ searchImages?(request: WebImageSearchRequest, signal?: AbortSignal): Promise<WebImageSearchResult> }"
+  },
+  {
+    "severity": "warning",
+    "kind": "ast-signature-changed",
+    "path": "packages/workspace/workspace/src/types.ts",
+    "detail": "签名变化: SessionActivityItem\n    旧: export interface SessionActivityItem { /** Family-specific identity: a session id, a job id, or a schedule id. */ readonly id: string /** Display label when the family carries one (a job label, a subagent label). */ readonly label?: string }\n    新: export interface SessionActivityItem { /** Family-specific identity: a session id, a job id, or a schedule id. */ readonly id: string /** Display label when the family carries one (a job's description or label, a subagent label). */ readonly label?: string }"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-account-notifications",
+    "detail": "新增导出: LIST_PATH"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-account-notifications",
+    "detail": "新增导出: CONTENT_PATH"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-account-notifications",
+    "detail": "新增导出: EVENTS_PATH"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-account-notifications",
+    "detail": "新增导出: DeepSeekAccountNotifications"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/api/workspace-files",
+    "detail": "新增导出: WorkspaceFileOperations"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/api/workspace-files",
+    "detail": "新增导出: refuseTooLarge"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/api/workspace-files",
+    "detail": "新增导出: writeIntentOf"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/boot/app-boot",
+    "detail": "新增导出: shuttingDown"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/boot/app-boot",
+    "detail": "新增导出: assertNotShuttingDown"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/boot/app-boot",
+    "detail": "新增导出: assertComposing"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/boot/app-boot",
+    "detail": "新增导出: unlessShuttingDown"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/boot/app-boot",
+    "detail": "新增导出: composing"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/boot/hmr",
+    "detail": "新增导出: profileInject"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/boot/hmr",
+    "detail": "新增导出: profileSettled"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/boot/hmr",
+    "detail": "新增导出: ProfileScope"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/boot/hmr",
+    "detail": "新增导出: disposedError"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/boot/plugin-manager",
+    "detail": "新增导出: isProtectedPlugin"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/client/ui-agent-preset",
+    "detail": "新增导出: saving"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/client/ui-agent-preset",
+    "detail": "新增导出: reveal"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/core/session-store",
+    "detail": "新增导出: rejection"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: REMOVAL_PRESET"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: FALLBACK_PRESET"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: ResponseDecision"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: ReviewOutcome"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: responseOf"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: priorRejections"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: streak"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: eventCache"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: catchUpCompactions"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: sessionFacts"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: prevSummary"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: prevCompactionId"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: needed"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: span"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: compacted"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: onFailure"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: decideResponse"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: allSafe"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: judgingRules"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: caughtUp"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: positioned"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: verdicts"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: settleResponse"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review",
+    "detail": "新增导出: migrate"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/client-ui-forge",
+    "detail": "新增导出: refreshWorktrees"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/client-ui-forge",
+    "detail": "新增导出: worktreeService"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/client-ui-office-frame-forwarding",
+    "detail": "新增导出: OpenDeadline"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/client-ui-office-frame-forwarding",
+    "detail": "新增导出: hostKey"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/client-ui-office-frame-forwarding",
+    "detail": "新增导出: opener"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/client-ui-office-frame-forwarding",
+    "detail": "新增导出: remainingMs"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/fs/tool-str-replace-editor",
+    "detail": "新增导出: replacementOptions"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/interaction/permission-presets",
+    "detail": "新增导出: AUTO_PRESET_UNAVAILABLE"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/interaction/permission-presets",
+    "detail": "新增导出: configuredDefault"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/preset/agent-preset-registry",
+    "detail": "新增导出: deployed"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/preset/agent-preset-registry",
+    "detail": "新增导出: legacyIds"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/preset/agent-preset-registry",
+    "detail": "新增导出: creatorTarget"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/schedule/schedule",
+    "detail": "新增导出: unreserved"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/shell/shell-local",
+    "detail": "新增导出: LocalShellConfigFields"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/shell/shell-local",
+    "detail": "新增导出: LocalShellConfig"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/shell/shell-local",
+    "detail": "新增导出: LocalShellErrorCode"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/shell/shell-local",
+    "detail": "新增导出: LocalShellError"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/shell/shell-local",
+    "detail": "新增导出: assertServiceableShellConfig"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/shell/shell-local",
+    "detail": "新增导出: collectedStreams"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/shell/shell-local",
+    "detail": "新增导出: LocalShellExecutor"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/shell/shell-local",
+    "detail": "新增导出: defaultTimeout"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/shell/shell-local",
+    "detail": "新增导出: maxTimeout"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/shell/shell-local",
+    "detail": "新增导出: stopCause"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/util/crypto",
+    "detail": "新增导出: NativeBase64Encoder"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/util/crypto",
+    "detail": "新增导出: hasNativeBase64Encoder"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/util/file-lock",
+    "detail": "新增导出: LOCK_PATH_PASSES"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/util/file-lock",
+    "detail": "新增导出: Held"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/util/file-lock",
+    "detail": "新增导出: LockAttempt"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/util/file-lock",
+    "detail": "新增导出: lockOpenedFile"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/util/file-lock",
+    "detail": "新增导出: FileLock"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/util/file-operations",
+    "detail": "新增导出: isCreateMode"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/util/file-operations",
+    "detail": "新增导出: requireWriteOptions"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/util/file-operations",
+    "detail": "新增导出: Publication"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/util/workspace-path",
+    "detail": "新增导出: FileMediaTarget"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/web",
+    "detail": "新增导出: PREFERRED_SEARCH_PROVIDER"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/workspace/workspace",
+    "detail": "新增导出: DeleteSessionOptions"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-account-notifications/src/error.ts",
+    "detail": "新增导出: AccountNotificationErrorCode"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-account-notifications/src/error.ts",
+    "detail": "新增导出: AccountNotificationError"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-account/src/types.ts",
+    "detail": "新增导出: AccountBizApiDomain"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-account/src/types.ts",
+    "detail": "新增导出: AccountBizApiAuthorization"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-account/src/types.ts",
+    "detail": "新增导出: AccountApiResponse"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-auth/src/types.ts",
+    "detail": "新增导出: DeepSeekAuthCredential"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-auth/src/types.ts",
+    "detail": "新增导出: DeepSeekAuthSource"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-chat-import/src/export-requests.ts",
+    "detail": "新增导出: EXPORT_PATH"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-chat-import/src/export-requests.ts",
+    "detail": "新增导出: DOWNLOAD_PATH"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-chat-import/src/export-requests.ts",
+    "detail": "新增导出: AccountExportAccess"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-chat-import/src/export-requests.ts",
+    "detail": "新增导出: EXPORT_OUTCOMES"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-chat-import/src/export-requests.ts",
+    "detail": "新增导出: DOWNLOAD_OUTCOMES"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-chat-import/src/export-requests.ts",
+    "detail": "新增导出: UNFINISHED"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-chat-import/src/export-requests.ts",
+    "detail": "新增导出: undocumented"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-chat-import/src/export-requests.ts",
+    "detail": "新增导出: fetchable"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-chat-import/src/export-requests.ts",
+    "detail": "新增导出: loopback"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-chat-import/src/export-requests.ts",
+    "detail": "新增导出: exportOutcome"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-chat-import/src/export-requests.ts",
+    "detail": "新增导出: exportTask"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/account/deepseek-chat-import/src/export-requests.ts",
+    "detail": "新增导出: harnessExportSource"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/api/workspace-controller/src/types.ts",
+    "detail": "新增导出: WorkspaceDeleteSessionRequest"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/api/workspace-controller/src/types.ts",
+    "detail": "新增导出: WorkspaceDeleteSessionValue"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/api/workspace-controller/src/types.ts",
+    "detail": "新增导出: WorkspaceCapabilities"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/api/workspace-files/src/types.ts",
+    "detail": "新增导出: WorkspaceByteCreateOptions"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/api/workspace-files/src/types.ts",
+    "detail": "新增导出: WorkspaceByteReplaceOptions"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/api/workspace-files/src/types.ts",
+    "detail": "新增导出: WorkspaceByteWriteOptions"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/boot/app-boot/src/profile-resolution/resolver.ts",
+    "detail": "新增导出: findEntry"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/boot/app-boot/src/profile-resolution/resolver.ts",
+    "detail": "新增导出: aliasedLocalCandidate"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/boot/app-boot/src/profile-resolution/resolver.ts",
+    "detail": "新增导出: aliased"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/boot/app-boot/src/profile-resolution/resolver.ts",
+    "detail": "新增导出: entryRequest"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/boot/app-boot/src/profile-resolution/resolver.ts",
+    "detail": "新增导出: bundleRequest"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/boot/app-boot/src/profile-resolution/resolver.ts",
+    "detail": "新增导出: routedRequest"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/computer-use/cua/src/tool-registration.ts",
+    "detail": "新增导出: CuaTools"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/computer-use/cua/src/tool-registration.ts",
+    "detail": "新增导出: programEnabled"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/computer-use/cua/src/tool-registration.ts",
+    "detail": "新增导出: defaultName"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/computer-use/cua/src/tool-registration.ts",
+    "detail": "新增导出: uncomposed"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/computer-use/cua/src/tool-registration.ts",
+    "detail": "新增导出: mountProgram"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/computer-use/cua/src/tool-registration.ts",
+    "detail": "新增导出: attachUncomposed"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/core/agent/src/types.ts",
+    "detail": "新增导出: InboxSettlement"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/core/agent/src/types.ts",
+    "detail": "新增导出: AdmittingState"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/core/agent/src/types.ts",
+    "detail": "新增导出: AdmittingWireState"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/core/tool-registry-ptc/src/ts-types.ts",
+    "detail": "新增导出: unionBody"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/core/tool-registry-ptc/src/ts-types.ts",
+    "detail": "新增导出: alternatives"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/core/tool-registry-ptc/src/ts-types.ts",
+    "detail": "新增导出: declareUnion"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/core/tool-registry-ptc/src/ts-types.ts",
+    "detail": "新增导出: branchIndent"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/core/tool-registry-ptc/src/ts-types.ts",
+    "detail": "新增导出: renderType"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/core/tool-registry-ptc/src/ts-types.ts",
+    "detail": "新增导出: renderSdkOutput"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/core/tools/src/presentation.ts",
+    "detail": "新增导出: WebSourceImage"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review/src/types.ts",
+    "detail": "新增导出: AutoReviewRisk"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review/src/types.ts",
+    "detail": "新增导出: AutoReviewUserApproval"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review/src/types.ts",
+    "detail": "新增导出: AutoReviewOutcome"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review/src/types.ts",
+    "detail": "新增导出: AutoReviewCallRef"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review/src/types.ts",
+    "detail": "新增导出: AutoReviewCallVerdict"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review/src/types.ts",
+    "detail": "新增导出: AutoReviewRoute"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review/src/types.ts",
+    "detail": "新增导出: AutoReviewFailure"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review/src/types.ts",
+    "detail": "新增导出: AutoReviewUserDecision"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review/src/types.ts",
+    "detail": "新增导出: AutoReviewRecord"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review/src/types.ts",
+    "detail": "新增导出: AutoReviewResponseView"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review/src/types.ts",
+    "detail": "新增导出: AutoReviewView"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/auto-review/src/types.ts",
+    "detail": "新增导出: AutoReviewCompactionRecord"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/client-ui-sidechat/src/types.ts",
+    "detail": "新增导出: SidechatDeleteUnusedRequest"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/client-ui-sidechat/src/types.ts",
+    "detail": "新增导出: SidechatDeleteUnusedValue"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/exec-host/src/protocol.ts",
+    "detail": "新增导出: V8_VERSION_TAG"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/exec-host/src/protocol.ts",
+    "detail": "新增导出: v8FormatVersion"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/exec-host/src/protocol.ts",
+    "detail": "新增导出: shift"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/exec-host/src/protocol.ts",
+    "detail": "新增导出: localFormatVersion"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/exec-host/src/protocol.ts",
+    "detail": "新增导出: supportedFormatVersion"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/exec-host/src/protocol.ts",
+    "detail": "新增导出: probed"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/exec-host/src/protocol.ts",
+    "detail": "新增导出: peerVersion"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/experimental/exec-host/src/protocol.ts",
+    "detail": "新增导出: localVersion"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/fs/fs/src/create-mode.ts",
+    "detail": "新增导出: FsCreateMode"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/fs/fs/src/write-options.ts",
+    "detail": "新增导出: isFsCreateMode"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/fs/fs/src/write-options.ts",
+    "detail": "新增导出: FsWriteOptions"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/mcp/mcp-client/src/connection.ts",
+    "detail": "新增导出: INSTRUCTIONS_CUT"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/mcp/mcp-client/src/connection.ts",
+    "detail": "新增导出: cutInstructions"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/mcp/mcp-client/src/connection.ts",
+    "detail": "新增导出: instructionBytes"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/session/session-format-v0-to-v1/src/migration.ts",
+    "detail": "新增导出: normalizeLegacyPermissionPreset"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/test-support/agent-loop-testkit/src/session-fixtures.ts",
+    "detail": "新增导出: assertCallerLive"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/typert/generator/src/compiler/analyzer.ts",
+    "detail": "新增导出: CORDIS_MODULE_NAMES"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/typert/generator/src/emit/emitter.ts",
+    "detail": "新增导出: blobKeys"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/util/official-bundles/src/cordis-aliases.ts",
+    "detail": "新增导出: CORDIS_PACKAGE_ALIASES"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/util/official-bundles/src/cordis-aliases.ts",
+    "detail": "新增导出: PARTNERS"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/util/official-bundles/src/cordis-aliases.ts",
+    "detail": "新增导出: cordisPackageAlias"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/util/official-bundles/src/cordis-aliases.ts",
+    "detail": "新增导出: aliasCordisRequest"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/util/official-bundles/src/cordis-aliases.ts",
+    "detail": "新增导出: sameCordisPackage"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: QUERY_IMAGE_MAX_BYTES"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: BY_TEXT_HINT"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: IMAGE_SOURCE_RULE"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: QueryImageSource"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: PlannedQueryImage"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: SearchPlan"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: given"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: region"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: parseImageSource"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: parseRegion"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: bounds"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: imageLine"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: alt"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: queryImageLabel"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: searchTitle"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: projectImage"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: isOptionalString"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: isWebSourceImage"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: runEach"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: runs"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: runImageSearches"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: runSearchByImage"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: runSearch"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: withUnreachableAdvice"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: loadQueryImage"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/tool-web/src/search.ts",
+    "detail": "新增导出: readConversationImage"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/web-deepseek-api/src/search.ts",
+    "detail": "新增导出: IMAGE_UNREACHABLE_PATTERN"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/web-deepseek-api/src/search.ts",
+    "detail": "新增导出: mapImageSearchResponse"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/web-deepseek-api/src/search.ts",
+    "detail": "新增导出: resultRecord"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/web-deepseek-api/src/search.ts",
+    "detail": "新增导出: pageSource"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/web-deepseek-api/src/search.ts",
+    "detail": "新增导出: sourceImage"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/web-deepseek-api/src/search.ts",
+    "detail": "新增导出: optionalText"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/web-deepseek-api/src/search.ts",
+    "detail": "新增导出: imageSearchInput"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/web-deepseek-api/src/search.ts",
+    "detail": "新增导出: queryImage"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/web-deepseek-api/src/search.ts",
+    "detail": "新增导出: unreachableImage"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/web/src/types.ts",
+    "detail": "新增导出: WebSearchSourceImage"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/web/src/types.ts",
+    "detail": "新增导出: WebSearchImageRegion"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/web/src/types.ts",
+    "detail": "新增导出: WebSearchQueryImage"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/web/src/types.ts",
+    "detail": "新增导出: WebImageSearchRequest"
+  },
+  {
+    "severity": "info",
+    "kind": "ast-export-added",
+    "path": "packages/web/web/src/types.ts",
+    "detail": "新增导出: WebImageSearchResult"
+  },
+  {
+    "severity": "breaking",
+    "kind": "config-field-removed",
+    "path": "config:@deepseek-ai/dsh-bash-local",
+    "detail": "配置字段被删除: cwd（cordis.yml 里写这些字段将失效）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "config-field-removed",
+    "path": "config:@deepseek-ai/dsh-bash-local",
+    "detail": "配置字段被删除: timeoutMs（cordis.yml 里写这些字段将失效）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "config-field-removed",
+    "path": "config:@deepseek-ai/dsh-bash-local",
+    "detail": "配置字段被删除: maxTimeoutMs（cordis.yml 里写这些字段将失效）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "config-field-removed",
+    "path": "config:@deepseek-ai/dsh-bash-local",
+    "detail": "配置字段被删除: maxOutputBytes（cordis.yml 里写这些字段将失效）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "config-field-removed",
+    "path": "config:@deepseek-ai/dsh-bash-local",
+    "detail": "配置字段被删除: maxSpillBytes（cordis.yml 里写这些字段将失效）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "config-field-removed",
+    "path": "config:@deepseek-ai/dsh-bash-local",
+    "detail": "配置字段被删除: graceMs（cordis.yml 里写这些字段将失效）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "config-field-removed",
+    "path": "config:@deepseek-ai/dsh-pwsh-local",
+    "detail": "配置字段被删除: cwd（cordis.yml 里写这些字段将失效）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "config-field-removed",
+    "path": "config:@deepseek-ai/dsh-pwsh-local",
+    "detail": "配置字段被删除: timeoutMs（cordis.yml 里写这些字段将失效）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "config-field-removed",
+    "path": "config:@deepseek-ai/dsh-pwsh-local",
+    "detail": "配置字段被删除: maxTimeoutMs（cordis.yml 里写这些字段将失效）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "config-field-removed",
+    "path": "config:@deepseek-ai/dsh-pwsh-local",
+    "detail": "配置字段被删除: maxOutputBytes（cordis.yml 里写这些字段将失效）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "config-field-removed",
+    "path": "config:@deepseek-ai/dsh-pwsh-local",
+    "detail": "配置字段被删除: maxSpillBytes（cordis.yml 里写这些字段将失效）"
+  },
+  {
+    "severity": "breaking",
+    "kind": "config-field-removed",
+    "path": "config:@deepseek-ai/dsh-pwsh-local",
+    "detail": "配置字段被删除: graceMs（cordis.yml 里写这些字段将失效）"
+  },
+  {
+    "severity": "info",
+    "kind": "config-field-added",
+    "path": "config:@deepseek-ai/dsh-agent-preset-registry",
+    "detail": "新增配置字段: legacyEnabled"
+  },
+  {
+    "severity": "info",
+    "kind": "config-field-added",
+    "path": "config:@deepseek-ai/dsh-api-workspace-controller",
+    "detail": "新增配置字段: installationDirectory"
+  },
+  {
+    "severity": "info",
+    "kind": "config-field-added",
+    "path": "config:@deepseek-ai/dsh-client-ui-agent-preset",
+    "detail": "新增配置字段: chatEnabled"
+  },
+  {
+    "severity": "info",
+    "kind": "config-field-added",
+    "path": "config:@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+    "detail": "新增配置字段: remoteReadTimeoutMs"
+  },
+  {
+    "severity": "info",
+    "kind": "config-field-added",
+    "path": "config:@deepseek-ai/dsh-deepseek-account-notifications",
+    "detail": "新增配置字段: requestTimeoutMs"
+  },
+  {
+    "severity": "info",
+    "kind": "config-field-added",
+    "path": "config:@deepseek-ai/dsh-deepseek-chat-import",
+    "detail": "新增配置字段: exportRequestTimeoutMs"
+  },
+  {
+    "severity": "info",
+    "kind": "config-field-added",
+    "path": "config:@deepseek-ai/dsh-experimental-auto-review",
+    "detail": "新增配置字段: safeCalls"
+  },
+  {
+    "severity": "info",
+    "kind": "config-field-added",
+    "path": "config:@deepseek-ai/dsh-permission-presets",
+    "detail": "新增配置字段: skipConfirmations"
+  },
+  {
+    "severity": "info",
+    "kind": "config-field-added",
+    "path": "config:@deepseek-ai/dsh-tool-cua",
+    "detail": "新增配置字段: exposedTool"
+  }
+]
